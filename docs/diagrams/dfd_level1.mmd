@@ -1,0 +1,10 @@
+flowchart LR
+  U[Patient Browser - Local Tesseract OCR] -->|lat/lng & filters| P1((1.0 Search Hospitals & Doctors))
+  U -->|Edited text ONLY - no file| P2((2.0 Rule-Based Specialty Detector))
+  U -->|rating & comment| P3((3.0 Reviews))
+  A[Admin] -->|JWT + status/doctors| P4((4.0 Auth & Admin CRUD))
+  P1 <--> D1[(D1 Hospitals/Doctors)]
+  P2 <--> D2[(D2 Specialties - No Rx Stored)]
+  P3 <--> D3[(D3 Reviews)]
+  P4 --> D1
+  P4 <--> D4[(D4 Users/Audit)]

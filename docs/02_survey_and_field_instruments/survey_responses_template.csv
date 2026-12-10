@@ -1,0 +1,2 @@
+response_id,respondent_role,locality_bengaluru,searched_hospital_recently,difficulty_finding_resource_1to5,emergency_delay_experienced,most_needed_resource,willing_to_use_web_portal_1to5,needs_accessibility_info,preferred_language,open_suggestion
+R001,[FILL: Patient/Attendant],[FILL: Area],[FILL: Yes/No],[FILL: 1-5],[FILL: Yes/No],[FILL: ED/ICU/Ambulance/Blood Bank/Pharmacy],[FILL: 1-5],[FILL: Yes/No],[FILL: English/Kannada/Hindi],[FILL: Optional comment]

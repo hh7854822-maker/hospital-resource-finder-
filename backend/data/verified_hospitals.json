@@ -1,0 +1,4168 @@
+{
+  "verified_on": "2026-12-03",
+  "hospitals": [
+    {
+      "name": "NIMHANS (National Institute of Mental Health and Neurosciences)",
+      "type": "government",
+      "address": "Hosur Road, Near Bangalore Milk Dairy, Hombegowda Nagar, Bengaluru, Karnataka 560029",
+      "area": "Hombegowda Nagar",
+      "lat": 12.938838,
+      "lng": 77.598179,
+      "phone": "080-26995000",
+      "email": null,
+      "website": "https://www.nimhans.ac.in",
+      "open_24x7": 1,
+      "source_url": "https://www.nimhans.ac.in/contact-us",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency Services (Neurology, Neurosurgery & Psychiatry) listed on nimhans.ac.in",
+          "source_url": "https://www.nimhans.ac.in/patient-care/emergency-services",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Neuroanaesthesia and Neurocritical Care listed under Departments",
+          "source_url": "https://www.nimhans.ac.in/departments",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-26995000",
+          "source_url": "https://www.nimhans.ac.in/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Transfusion Medicine & Haematology listed under Departments",
+          "source_url": "https://www.nimhans.ac.in/departments",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-26995000",
+          "source_url": "https://www.nimhans.ac.in/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Neurology Specialty Unit",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Department of Neurology",
+          "designation": "OPD Clinic",
+          "photo_url": null,
+          "source_url": "https://www.nimhans.ac.in/departments",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Neurosurgery Specialty Unit",
+          "qualification": null,
+          "specialty": "Neurosurgery",
+          "department": "Department of Neurosurgery",
+          "designation": "OPD Clinic",
+          "photo_url": null,
+          "source_url": "https://www.nimhans.ac.in/departments",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Psychiatry Specialty Unit",
+          "qualification": null,
+          "specialty": "Psychiatry",
+          "department": "Department of Psychiatry",
+          "designation": "OPD Clinic",
+          "photo_url": null,
+          "source_url": "https://www.nimhans.ac.in/departments",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Sri Jayadeva Institute of Cardiovascular Sciences and Research",
+      "type": "government",
+      "address": "Bannerghatta Main Road, Phase 3, Jayanagar 9th Block, Bengaluru, Karnataka 560069",
+      "area": "Jayanagar 9th Block",
+      "lat": 12.918057,
+      "lng": 77.599187,
+      "phone": "080-22977400",
+      "email": "director.sjicr@gmail.com",
+      "website": "https://jayadevacardiology.com",
+      "open_24x7": 1,
+      "source_url": "https://jayadevacardiology.com/contact_us.html",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency OPD / Casualty 080-22972220 (24 Hours)",
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "ICCU 1–6 listed on official contact directory",
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Ambulance Services 080-22972220 / 22972203",
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-22977400",
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-22977400",
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "General Cardiology OPD Desk",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Department of Cardiology",
+          "designation": "General OPD Nurse Station (080-22972235)",
+          "photo_url": null,
+          "source_url": "https://jayadevacardiology.com/contact_us.html",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "09:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "9.00 A.M. to 4.30 P.M. listed on contact_us.html",
+              "source_url": "https://jayadevacardiology.com/contact_us.html",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Victoria Hospital (BMCRI)",
+      "type": "government",
+      "address": "Near City Market, Fort Road, Halsurpete, Nagarathpete, Bengaluru, Karnataka 560002",
+      "area": "KR Market / Fort Road",
+      "lat": 12.963503,
+      "lng": 77.573711,
+      "phone": "080-26701150",
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility/victoria-hospital/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed in district directory, please call 080-26701150",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Bowring and Lady Curzon Hospital",
+      "type": "government",
+      "address": "Lady Curzon Road, Shivaji Nagar, Tasker Town, Bengaluru, Karnataka 560001",
+      "area": "Shivajinagar",
+      "lat": 12.983343,
+      "lng": 77.604687,
+      "phone": "080-25591362",
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed in district directory, please call 080-25591362",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Vanivilas Women and Children Hospital",
+      "type": "government",
+      "address": "Krishnarajendra Road, Bengaluru, Karnataka",
+      "area": "KR Road / Kalasipalya",
+      "lat": 12.961464,
+      "lng": 77.574019,
+      "phone": "080-26705206",
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed in district directory, please call 080-26705206",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "K.C. General Hospital",
+      "type": "government",
+      "address": "#89, 5th Cross Road, Behind Police Station, Malleswaram, Bengaluru, Karnataka 560003",
+      "area": "Malleshwaram",
+      "lat": 13.002735,
+      "lng": 77.570325,
+      "phone": null,
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility/k-c-general-hospital/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Kidwai Memorial Institute of Oncology",
+      "type": "government",
+      "address": "Dr M H Marigowda Road, Near Bangalore Dairy, Bengaluru, Karnataka 560029",
+      "area": "Hombegowda Nagar",
+      "lat": 12.936425,
+      "lng": 77.598166,
+      "phone": "080-26094000",
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed in district directory, please call 080-26094000",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "ESI Hospital Rajajinagar",
+      "type": "government",
+      "address": "8/3, E Block, I Block, I Stage, Rajajinagar, Bengaluru, Karnataka 560010",
+      "area": "Rajajinagar",
+      "lat": 13.003129,
+      "lng": 77.551153,
+      "phone": "080-23324112",
+      "email": null,
+      "website": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "open_24x7": null,
+      "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed in district directory, please call 080-23324112",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Bangalore Baptist Hospital",
+      "type": "trust",
+      "address": "Bellary Road, Hebbal, Bengaluru, Karnataka 560024",
+      "area": "Hebbal",
+      "lat": 13.035789,
+      "lng": 77.589498,
+      "phone": "+91 8022024700",
+      "email": null,
+      "website": "https://bbh.org.in",
+      "open_24x7": 1,
+      "source_url": "https://bbh.org.in/departments-and-specialities/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency helpline 8880408040 listed on bbh.org.in",
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bbh.org.in/departments-and-specialities/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bbh.org.in/departments-and-specialities/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Blood Bank listed on bbh.org.in/departments-and-specialities/",
+          "source_url": "https://bbh.org.in/departments-and-specialities/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://bbh.org.in/departments-and-specialities/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Ullahas Jagadish",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Vishak D",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Anila Shirley Harrison",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Yashaswini H Raya",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Merlyn Varghese",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Vignesh Narayan R",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Spoorthi Sreeram",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Mohammad Fakruddin",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Tripti Swami",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Kiranmala Keithellakpam",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Medical Staff Directory",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://bbh.org.in/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "St. Martha's Hospital",
+      "type": "trust",
+      "address": "5, Nrupathunga Road, RBI Colony, Sampangi Rama Nagar, Bengaluru, Karnataka 560001",
+      "area": "Nrupathunga Road",
+      "lat": 12.973008,
+      "lng": 77.585602,
+      "phone": "18602080208",
+      "email": null,
+      "website": "https://stmarthas.in",
+      "open_24x7": 1,
+      "source_url": "https://stmarthas.in/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "24 Hour Emergency & Casualty Services listed on stmarthas.in",
+          "source_url": "https://stmarthas.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Surgical, Medical, Paediatric, Neonatal & Coronary ICUs listed on stmarthas.in",
+          "source_url": "https://stmarthas.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Ambulance Support Service listed on stmarthas.in",
+          "source_url": "https://stmarthas.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Blood Bank": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Blood Centre listed on stmarthas.in",
+          "source_url": "https://stmarthas.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Pharmacy": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "24 Hour Pharmacy listed on stmarthas.in",
+          "source_url": "https://stmarthas.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "St. John's Medical College Hospital",
+      "type": "trust",
+      "address": "Sarjapur Main Road, Koramangala, Bengaluru, Karnataka 560034",
+      "area": "Koramangala / Sarjapur Rd",
+      "lat": 12.929678,
+      "lng": 77.618358,
+      "phone": "+91 080 22065000",
+      "email": null,
+      "website": "https://www.stjohns.in/hospital/",
+      "open_24x7": null,
+      "source_url": "https://www.stjohns.in/hospital/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not explicitly listed on scraped page, please call +91 080 22065000",
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Jayalekshmi T.S",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Clinical Faculty",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Narendra S Mashalkar",
+          "qualification": null,
+          "specialty": "Plastic Surgery",
+          "department": "Clinical Faculty",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Chetas H.G",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Clinical Faculty",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Abha Rani Kujur",
+          "qualification": null,
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Clinical Faculty",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Sunderraj Ellur",
+          "qualification": null,
+          "specialty": "Plastic Surgery",
+          "department": "Clinical Faculty",
+          "designation": null,
+          "photo_url": null,
+          "source_url": "https://www.stjohns.in/hospital/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Sri Sathya Sai Institute of Higher Medical Sciences (Whitefield)",
+      "type": "trust",
+      "address": "EPIP Area, Whitefield, Bengaluru, Karnataka 560066",
+      "area": "Whitefield",
+      "lat": 12.995743,
+      "lng": 77.757949,
+      "phone": "+91 80 4710 4600",
+      "email": null,
+      "website": "https://whitefield.sssihms.org",
+      "open_24x7": 1,
+      "source_url": "https://whitefield.sssihms.org/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency 24/7 listed on whitefield.sssihms.org",
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call +91 80 4710 4600",
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Outpatient Help Desk (Prior Appointment)",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Tertiary Care OPD",
+          "designation": "Mon–Sat 10:00 AM – 4:00 PM",
+          "photo_url": null,
+          "source_url": "https://whitefield.sssihms.org/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "10:00",
+              "end_time": "16:00",
+              "mode": "appointment",
+              "notes": "10 AM – 4 PM, Monday to Saturday",
+              "source_url": "https://whitefield.sssihms.org/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KIMS Hospital (Kempegowda Institute of Medical Sciences)",
+      "type": "trust",
+      "address": "K.R. Road, V.V. Puram, Bengaluru, Karnataka 560004",
+      "area": "VV Puram",
+      "lat": 12.956302,
+      "lng": 77.574787,
+      "phone": "+91-80-26715790",
+      "email": null,
+      "website": "https://www.kimsbangalore.edu.in",
+      "open_24x7": null,
+      "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+      "verified_on": "2026-12-03",
+      "data_quality": "partial",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not explicitly listed on scraped contact page, please call +91-80-26715790",
+          "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.kimsbangalore.edu.in/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Narayana Nethralaya (Indiranagar)",
+      "type": "trust",
+      "address": "#1/1, 1st Main Road, Defence Colony, 100ft Road, Indiranagar, Bengaluru, Karnataka 560038",
+      "area": "Indiranagar",
+      "lat": 12.981243,
+      "lng": 77.640774,
+      "phone": "080-66660726",
+      "email": "info@narayananethralaya.com",
+      "website": "https://www.narayananethralaya.org",
+      "open_24x7": null,
+      "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed, please call 080-66660726",
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Specialty Eye Hospital — not listed",
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed, please call",
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed, please call",
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed, please call",
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Rohit Shetty",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Refractive Surgery",
+          "designation": "Director",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Colin A S Nazareth",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Cataract Surgery",
+          "designation": "Medical Director",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Chaitra N. Gowda",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Cornea Surgery",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Prathibha Hande",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Vitreoretinal Service",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Prashanth R",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Glaucoma",
+          "designation": "HOD & Consultant",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Juhi Daga",
+          "qualification": null,
+          "specialty": "Ophthalmology",
+          "department": "Ocular Oncology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Sakra World Hospital",
+      "type": "private",
+      "address": "SY No. 52/2 & 52/3, Devarabeesanahalli, Varthur Hobli, Outer Ring Road, Marathahalli, Bengaluru 560103",
+      "area": "Bellandur / Marathahalli",
+      "lat": 12.941960009114528,
+      "lng": 77.68412221702144,
+      "phone": "080 4969 4969",
+      "email": null,
+      "website": "https://www.sakraworldhospital.com",
+      "open_24x7": 1,
+      "source_url": "https://www.sakraworldhospital.com/contact-us",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency 080 4962 4962 (24x7) listed in schema & emergency-service",
+          "source_url": "https://www.sakraworldhospital.com/emergency-service",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call",
+          "source_url": "https://www.sakraworldhospital.com/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call",
+          "source_url": "https://www.sakraworldhospital.com/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sakraworldhospital.com/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sakraworldhospital.com/contact-us",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Anjali Vishwanath",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "General Medicine",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-anjali-vishwanath-pathologist",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. A Chris Deepak",
+          "qualification": null,
+          "specialty": "Dentistry",
+          "department": "Dentistry",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-a-chris-deepak-department-of-dentistry",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Adarsh Babu K",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "General Medicine",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-adarsh-babu-k-orthopaedics",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Adil Sadiq",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Cardiology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-adil-sadiq-institute-of-cardiac-sciences",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ajay Handa",
+          "qualification": null,
+          "specialty": "Pulmonology",
+          "department": "Pulmonology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-ajay-handa-respiratory-medicine",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Akshay Deshpande",
+          "qualification": null,
+          "specialty": "Gastroenterology",
+          "department": "Gastroenterology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-akshay-deshpande-gastroenterology--hepatology",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Akshay Shetty",
+          "qualification": null,
+          "specialty": "Dentistry",
+          "department": "Dentistry",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-akshay-shetty-department-of-dentistry",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Alok Mohan Uppar",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Neurology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-alok-mohan-uppar-neurosurgery",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Gp Capt (Dr) Ameet Kumar",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "General Medicine",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/gp-capt-dr-ameet-kumar-gi-hpb-surgeon",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Amruthesh T.M",
+          "qualification": null,
+          "specialty": "Gastroenterology",
+          "department": "Gastroenterology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-amruthesh-tm-gastro-specialist-in-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Anand Bandachar Mamdapur",
+          "qualification": null,
+          "specialty": "Emergency Medicine",
+          "department": "Emergency Medicine",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-anand-bandachar-mamdapur-critical-care-medicine",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Anil Kumar Pura Lingegowda",
+          "qualification": null,
+          "specialty": "Paediatrics",
+          "department": "Paediatrics",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sakraworldhospital.com/doctors/dr-anil-kumar-pura-lingegowda-pediatric-surgery",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "HOSMAT Hospital (Magrath Road)",
+      "type": "private",
+      "address": "45, Magrath Road, Ashok Nagar, Bengaluru, Karnataka 560025",
+      "area": "Magrath Road / Ashok Nagar",
+      "lat": 12.969112,
+      "lng": 77.613309,
+      "phone": "080-25593796",
+      "email": null,
+      "website": "https://hosmathospitals.com",
+      "open_24x7": 1,
+      "source_url": "https://hosmathospitals.com/doctors/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "24/7 Emergency & Accident Trauma listed on hosmathospitals.com",
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call",
+          "source_url": "https://hosmathospitals.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://hosmathospitals.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://hosmathospitals.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://hosmathospitals.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Prakash B L",
+          "qualification": "MBBS M.S (Ortho), DNB. FAO (USA)",
+          "specialty": "Orthopaedics",
+          "department": "Sr. Consultant-Orthopaedic & Joint Replacement Surgeon",
+          "designation": "Sr. Consultant-Orthopaedic & Joint Replacement Surgeon",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "10:30",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:30 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Krishan Prasad",
+          "qualification": "MBBS, MS (Ortho), MCh Orthopedics",
+          "specialty": "Orthopaedics",
+          "department": "Consultant Orthopedic Surgeon",
+          "designation": "Consultant Orthopedic Surgeon",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "14:00",
+              "end_time": "18:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 2:00 pm – 6:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Ravishankar M R",
+          "qualification": "MBBS, MS (ortho) PGIMER-CHD",
+          "specialty": "Orthopaedics",
+          "department": "Consultant & HOD – Orthopaedic Trauma Surgeon",
+          "designation": "Consultant & HOD – Orthopaedic Trauma Surgeon",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 10:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 10:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 10:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Chetan A",
+          "qualification": "MBBS, MS (Ortho)",
+          "specialty": "Orthopaedics",
+          "department": "Consultant Orthopaedic/Trauma Surgeon",
+          "designation": "Consultant Orthopaedic/Trauma Surgeon",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "11:00",
+              "end_time": "18:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 11:00 am – 6:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "11:00",
+              "end_time": "18:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 11:00 am – 6:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "11:00",
+              "end_time": "18:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 11:00 am – 6:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Vijay Girish",
+          "qualification": "MBBS, DNB (Orthopaedic Surgery)",
+          "specialty": "Orthopaedics",
+          "department": "Sr. Consultant Orthopaedic Surgeon Knee & Shoulder Specialist",
+          "designation": "Sr. Consultant Orthopaedic Surgeon Knee & Shoulder Specialist",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "10:00",
+              "end_time": "16:30",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10:00 am – 4:30 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Bhushan Joseph",
+          "qualification": "MBBS, MCh (Neurosurgery)",
+          "specialty": "Orthopaedics",
+          "department": "Sr. Consultant Neuro & Spine Surgery",
+          "designation": "Sr. Consultant Neuro & Spine Surgery",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "09:00",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 9:00 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "09:00",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 9:00 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "09:00",
+              "end_time": "14:00",
+              "mode": "OPD",
+              "notes": "Monday, Wednesday, Friday 9:00 am – 2:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. N C Prakash",
+          "qualification": "MBBS, MS, MCh",
+          "specialty": "Orthopaedics",
+          "department": "Consultant Neuro & Spine Surgeon",
+          "designation": "Consultant Neuro & Spine Surgeon",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 2,
+              "start_time": "09:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Tuesday, Thursday, Saturday (Magrath Road) 9:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "09:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Tuesday, Thursday, Saturday (Magrath Road) 9:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "09:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Tuesday, Thursday, Saturday (Magrath Road) 9:00 am – 3:00 pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Nanda Kishor K M",
+          "qualification": "MDS, MBA, PhD",
+          "specialty": "Dentistry",
+          "department": "Micro Endodontist and Cosmetic Dentist",
+          "designation": "Micro Endodontist and Cosmetic Dentist",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 1,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 2,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday 10am to 3pm",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Anita David",
+          "qualification": "MBBS, DGO, DNB-OBG",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Consultant - Gynaecologist, Infertility Specialist Vaginal & Laparoscopic Surgeon (OBS & G",
+          "designation": "Consultant - Gynaecologist, Infertility Specialist Vaginal & Laparoscopic Surgeon (OBS & G",
+          "photo_url": null,
+          "source_url": "https://hosmathospitals.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": [
+            {
+              "day_of_week": 2,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Wednesday, Friday, Saturday (Kalyan Nagar), Tuesday, Thursday (Sadashivnagar) 10:00 am – 3:00 pm (Kalyan Nagar), 10:00 am – 4:00 pm (Sadashivnagar)",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 3,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Wednesday, Friday, Saturday (Kalyan Nagar), Tuesday, Thursday (Sadashivnagar) 10:00 am – 3:00 pm (Kalyan Nagar), 10:00 am – 4:00 pm (Sadashivnagar)",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 4,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Wednesday, Friday, Saturday (Kalyan Nagar), Tuesday, Thursday (Sadashivnagar) 10:00 am – 3:00 pm (Kalyan Nagar), 10:00 am – 4:00 pm (Sadashivnagar)",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 5,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Wednesday, Friday, Saturday (Kalyan Nagar), Tuesday, Thursday (Sadashivnagar) 10:00 am – 3:00 pm (Kalyan Nagar), 10:00 am – 4:00 pm (Sadashivnagar)",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            },
+            {
+              "day_of_week": 6,
+              "start_time": "10:00",
+              "end_time": "15:00",
+              "mode": "OPD",
+              "notes": "Wednesday, Friday, Saturday (Kalyan Nagar), Tuesday, Thursday (Sadashivnagar) 10:00 am – 3:00 pm (Kalyan Nagar), 10:00 am – 4:00 pm (Sadashivnagar)",
+              "source_url": "https://hosmathospitals.com/doctors/",
+              "verified_on": "2026-12-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aster CMI Hospital (Hebbal)",
+      "type": "private",
+      "address": "No. 43/2, New Airport Road, NH 44, Sahakar Nagar, Hebbal, Bengaluru, Karnataka 560092",
+      "area": "Hebbal / Sahakar Nagar",
+      "lat": 13.05525,
+      "lng": 77.59161,
+      "phone": "080-43420100",
+      "email": null,
+      "website": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+      "open_24x7": null,
+      "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call 080-43420100",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Somashekhar S P",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Chairman - Medical Advisory Board, Aster DM Healthcare - GCC & India, ...",
+          "designation": "Chairman - Medical Advisory Board, Aster DM Healthcare - GCC & India, ...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Vijay K Ahuja",
+          "qualification": null,
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Senior Advisor, Gynaecologic Oncology Services, Bengaluru Cluster & He...",
+          "designation": "Senior Advisor, Gynaecologic Oncology Services, Bengaluru Cluster & He...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ravi Gopal Varma",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Director - Aster Global Centre of Excellence in Neurosciences & Lead ...",
+          "designation": "Director - Aster Global Centre of Excellence in Neurosciences & Lead ...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Naresh Bhat",
+          "qualification": null,
+          "specialty": "Paediatrics",
+          "department": "Chief of Gastroenterology Prof. (Dr.) N. Karthik Nagesh Program Director - Pediatric Centr",
+          "designation": "Chief of Gastroenterology Prof. (Dr.) N. Karthik Nagesh Program Director - Pediatric Centr",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Gayathri Karthik Nagesh Program",
+          "qualification": null,
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Director - Department of Obstetrics & Gynecology",
+          "designation": "Director - Department of Obstetrics & Gynecology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. M S Belliappa",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "HOD and Lead Consultant - Radiation Oncology",
+          "designation": "HOD and Lead Consultant - Radiation Oncology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ashwin K R",
+          "qualification": null,
+          "specialty": "ENT",
+          "department": "HOD - Department of Surgical Oncology, Aster Whitefield Hospital & Con...",
+          "designation": "HOD - Department of Surgical Oncology, Aster Whitefield Hospital & Con...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. C N Patil",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "HOD and Lead Consultant - Medical Oncology & Haemato-Oncology",
+          "designation": "HOD and Lead Consultant - Medical Oncology & Haemato-Oncology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Girish S. Shetkar",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Senior Consultant - Head & Neck Oncology",
+          "designation": "Senior Consultant - Head & Neck Oncology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Poovamma C U",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Lead & HOD – Breast Oncology & Oncoplasty",
+          "designation": "Lead & HOD – Breast Oncology & Oncoplasty",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Aster Whitefield Hospital",
+      "type": "private",
+      "address": "Plot No. 2, 3 & 4, Survey No. 76, Sadaramangala Industrial Area, Whitefield, Bengaluru 560066",
+      "area": "Whitefield",
+      "lat": 12.98958631022461,
+      "lng": 77.73366944273792,
+      "phone": "080-4510-8888",
+      "email": null,
+      "website": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+      "open_24x7": null,
+      "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call 080-4510-8888",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Somashekhar S P",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Chairman - Medical Advisory Board, Aster DM Healthcare - GCC & India, ... Prof.",
+          "designation": "Chairman - Medical Advisory Board, Aster DM Healthcare - GCC & India, ... Prof.",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Satish Rudrappa Group",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Director – Aster International Institute of Neurosciences and Sp...",
+          "designation": "Director – Aster International Institute of Neurosciences and Sp...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ashok B C",
+          "qualification": null,
+          "specialty": "ENT",
+          "department": "HOD - Department of Plastic Reconstructive and Aesthetic surgery & Chi...",
+          "designation": "HOD - Department of Plastic Reconstructive and Aesthetic surgery & Chi...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Naveen Chandra G S",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "HOD and Lead Consultant - Department of Interventional Cardiology",
+          "designation": "HOD and Lead Consultant - Department of Interventional Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Swaroop Gopal Group",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Director – Aster International Institute of Neurosciences and Sp...",
+          "designation": "Director – Aster International Institute of Neurosciences and Sp...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Dheeraj Shyam V N",
+          "qualification": null,
+          "specialty": "ENT",
+          "department": "Consultant - Interventional Radiology",
+          "designation": "Consultant - Interventional Radiology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Abhijith B R",
+          "qualification": null,
+          "specialty": "Gastroenterology",
+          "department": "Lead Consultant - Medical Gastroenterology",
+          "designation": "Lead Consultant - Medical Gastroenterology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Suchismitha Rajamanya",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Lead Consultant & HOD - Internal Medicine",
+          "designation": "Lead Consultant & HOD - Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Yathish G C",
+          "qualification": null,
+          "specialty": "Rheumatology",
+          "department": "Lead Consultant - Rheumatology",
+          "designation": "Lead Consultant - Rheumatology",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. H R S Girn",
+          "qualification": null,
+          "specialty": "Hepatology",
+          "department": "Senior Consultant – Hepato Pancreato Biliary & Multi Organ Transplanta...",
+          "designation": "Senior Consultant – Hepato Pancreato Biliary & Multi Organ Transplanta...",
+          "photo_url": null,
+          "source_url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Sagar Hospitals (Jayanagar)",
+      "type": "private",
+      "address": "#44/54, 30th Cross Road, Tilak Nagar, Jayanagar, Bengaluru, Karnataka 560041",
+      "area": "Jayanagar / Tilaknagar",
+      "lat": 12.928,
+      "lng": 77.5996,
+      "phone": "+91 80 69555555",
+      "email": null,
+      "website": "https://www.sagarhospitals.in",
+      "open_24x7": 1,
+      "source_url": "https://www.sagarhospitals.in/health/emergency/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency Medicine listed on sagarhospitals.in/health/emergency/",
+          "source_url": "https://www.sagarhospitals.in/health/emergency/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "ICU Care listed on sagarhospitals.in",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call +91 80 69555555",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. M Munireddy",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Consultant General Surgeon",
+          "designation": "Consultant General Surgeon",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Subhash R C",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Consultant General Surgeon",
+          "designation": "Consultant General Surgeon",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Niranjan P",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Consultant General Surgeon",
+          "designation": "Consultant General Surgeon",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Poorna Chandra K S",
+          "qualification": null,
+          "specialty": "Gastroenterology",
+          "department": "Chief Consultant Medical Gastroentrologist & Hepatologist",
+          "designation": "Chief Consultant Medical Gastroentrologist & Hepatologist",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Arun L Naik Sr.",
+          "qualification": null,
+          "specialty": "Neurosurgery",
+          "department": "Consultant Neurosurgeon",
+          "designation": "Consultant Neurosurgeon",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ravish I R",
+          "qualification": null,
+          "specialty": "Urology",
+          "department": "Chief Consultant Urologist",
+          "designation": "Chief Consultant Urologist",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Indira C Reddy",
+          "qualification": null,
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Consultant Gynaecologist",
+          "designation": "Consultant Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Priyanka H K",
+          "qualification": null,
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Consultant Gynaecologist",
+          "designation": "Consultant Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Dwijendra Prasad",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Consultant Internal Medicine",
+          "designation": "Consultant Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Sheelu Srinivas",
+          "qualification": null,
+          "specialty": "ENT",
+          "department": "Consultant ENT Surgeon",
+          "designation": "Consultant ENT Surgeon",
+          "photo_url": null,
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Sagar Hospitals (DSI, Kumaraswamy Layout)",
+      "type": "private",
+      "address": "Behind DSI Campus, Shavige Malleshwara Hills, Kumaraswamy Layout, Bengaluru, Karnataka 560078",
+      "area": "Kumaraswamy Layout",
+      "lat": 12.90795,
+      "lng": 77.565063,
+      "phone": "080-42999100",
+      "email": null,
+      "website": "https://www.sagarhospitals.in",
+      "open_24x7": 1,
+      "source_url": "https://www.sagarhospitals.in/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency Care listed on sagarhospitals.in",
+          "source_url": "https://www.sagarhospitals.in/health/emergency/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "ICU Care listed on sagarhospitals.in",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-42999100",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sagarhospitals.in/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": []
+    },
+    {
+      "name": "Manipal Hospital (Old Airport Road)",
+      "type": "private",
+      "address": "98, HAL Old Airport Road, Bengaluru, Karnataka 560017",
+      "area": "HAL Old Airport Road",
+      "lat": 12.959678,
+      "lng": 77.649238,
+      "phone": "080-22221111",
+      "email": null,
+      "website": "https://www.manipalhospitals.com/oldairportroad/",
+      "open_24x7": 1,
+      "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Accident and Emergency Care listed on manipalhospitals.com",
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified publicly, please call 080-22221111",
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "DR. ANOOP AMARNATH",
+          "qualification": "MRCP (UK) | DGM (UK), Residency In Nephrology (UK)",
+          "specialty": "Nephrology",
+          "department": "Chairman And HOD Of Geriatric Medicine",
+          "designation": "Chairman And HOD Of Geriatric Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. S VIDYADHARA",
+          "qualification": "MBBS | MS | DNB | FNB (Spine Surgery) | FHKU (Spine Surgery)",
+          "specialty": "Orthopaedics",
+          "department": "Chairman And HOD - Spine Surgery, Consultant - Robotic Spine Surgeon And Co-Chairman - Med",
+          "designation": "Chairman And HOD - Spine Surgery, Consultant - Robotic Spine Surgeon And Co-Chairman - Med",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. SATYANARAYANA MYSORE",
+          "qualification": "MBBS | DNB (Internal Medicine) | FRACP (Australia) | FCCP | FACP",
+          "specialty": "Pulmonology",
+          "department": "Chairman HOD & Consultant - Pulmonology Sleep Medicine & Lung Transplant Physician",
+          "designation": "Chairman HOD & Consultant - Pulmonology Sleep Medicine & Lung Transplant Physician",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. SHABBER ZAVERI",
+          "qualification": "MBBS, MS (General Surgery), M.Ch (Surgical Oncology)",
+          "specialty": "Oncology",
+          "department": "Chairman HOD And Consultant - Surgical Oncology & Robotic Surgery",
+          "designation": "Chairman HOD And Consultant - Surgical Oncology & Robotic Surgery",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. (PROF) SAMPATH CHANDRA PRASAD RAO Program",
+          "qualification": "MBBS | MS | DNB | FEB-ORLHNS | FACS | FEAONO",
+          "specialty": "ENT",
+          "department": "Lead - Skull Base Surgery, Consultant – ENT, Head & Neck Surgeon, Cochlear Implantologist",
+          "designation": "Lead - Skull Base Surgery, Consultant – ENT, Head & Neck Surgeon, Cochlear Implantologist",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. A SIVAGNANAM",
+          "qualification": "MBBS | MD | DNB (Paediatrics) | ISCCM Fellowship In Paediatric Critical Care",
+          "specialty": "Paediatrics",
+          "department": "HOD And Consultant - Paediatric Emergency",
+          "designation": "HOD And Consultant - Paediatric Emergency",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. ABHISHEK PATIL",
+          "qualification": "MBBS From KIMS, Hubli | MD (Medicine) From UCMS & GTBH, New Delhi | DNB (Rheumatology) From IAH, New Delhi | PG Diploma MSK USG- UCAM, Spain",
+          "specialty": "Rheumatology",
+          "department": "HOD And Consultant - Rheumatology And Clinical Immunology",
+          "designation": "HOD And Consultant - Rheumatology And Clinical Immunology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. ADITI CHOPRA",
+          "qualification": "MBBS | MD (Medicine) | DM Endocrinology",
+          "specialty": "Endocrinology",
+          "department": "HOD And Consultant - Diabetes And Endocrinology",
+          "designation": "HOD And Consultant - Diabetes And Endocrinology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AMBUJA K",
+          "qualification": "MBBS | DCP",
+          "specialty": "General Medicine",
+          "department": "HOD & Consultant - Transfusion Medicine",
+          "designation": "HOD & Consultant - Transfusion Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AMIT RAUTHAN",
+          "qualification": "MBBS | MD (Internal Medicine) | DM (Medical Oncology) | ESMO Certification (European Society Of Medical Oncology Accreditation)",
+          "specialty": "Oncology",
+          "department": "HOD & Consultant - Medical Oncology, Immunotherapy And Precision Medicine",
+          "designation": "HOD & Consultant - Medical Oncology, Immunotherapy And Precision Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Manipal Hospital (Whitefield)",
+      "type": "private",
+      "address": "143, 212-2015, EPIP Industrial Area, Hoodi, Whitefield, Bengaluru, Karnataka 560066",
+      "area": "Whitefield",
+      "lat": 12.958181,
+      "lng": 77.745381,
+      "phone": "080-22221111",
+      "email": null,
+      "website": "https://www.manipalhospitals.com/whitefield/",
+      "open_24x7": 1,
+      "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency services listed on manipalhospitals.com/whitefield/",
+          "source_url": "https://www.manipalhospitals.com/whitefield/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Critical Care Medicine department listed",
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/whitefield/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/whitefield/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.manipalhospitals.com/whitefield/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "DR. SUNIL KARANTH",
+          "qualification": "MD (Internal Medicine) From Kasturba Medical College, Mangalore | FNB (Critical Care Medicine) From Manipal Hospital, Bangalore | European D",
+          "specialty": "Critical Care",
+          "department": "Chairman & Consultant - Critical Care Medicine",
+          "designation": "Chairman & Consultant - Critical Care Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. (GP CAPT) ASHISH CHAUHAN",
+          "qualification": "MBBS | MD (Medicine) | DNB (Cardiology)",
+          "specialty": "Cardiology",
+          "department": "Consultant - Cardiology",
+          "designation": "Consultant - Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AANCHAL KHEMANI",
+          "qualification": "MBBS | DCH | DNB (Paediatrics) | Fellowship In Paediatric Pulmonology | Diplomate ERS - Paediatric Respiratory Medicine",
+          "specialty": "Paediatrics",
+          "department": "Associate Consultant - Paediatric Pulmonology And Sleep Medicine",
+          "designation": "Associate Consultant - Paediatric Pulmonology And Sleep Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. ABHA VERMA",
+          "qualification": "MBBS | MD (Radio-Diagnosis) | DM (Neuroimaging And Interventional Radiology)",
+          "specialty": "Neurology",
+          "department": "Consultant - Radiology",
+          "designation": "Consultant - Radiology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. ABHAYA KUMAR SM",
+          "qualification": "MBBS | MD- Gen.Medicine | DM-Medical Oncology",
+          "specialty": "Oncology",
+          "department": "Consultant - Medical Oncology",
+          "designation": "Consultant - Medical Oncology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. ABHINAV RAINA",
+          "qualification": "MBBS | MD Medicine | DM Neurology",
+          "specialty": "Neurology",
+          "department": "Consultant - Neurology",
+          "designation": "Consultant - Neurology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AJAY KUMAR S P",
+          "qualification": "MBBS | DNB Orthopaedics | Fellowship In Spine Surgery (Manipal University) | FMISS (Mumbai) | MNAMS (Delhi)",
+          "specialty": "Orthopaedics",
+          "department": "Consultant - Spine Care",
+          "designation": "Consultant - Spine Care",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AKSHATHA HEGDE",
+          "qualification": "MBBS | MD (Internal Medicine) | DrNB (Neurology)",
+          "specialty": "Neurology",
+          "department": "Associate Consultant - Neurology",
+          "designation": "Associate Consultant - Neurology",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "DR. AKSHAYA KINAGI",
+          "qualification": "MBBS | MD",
+          "specialty": "General Medicine",
+          "department": "Consultant - Internal Medicine",
+          "designation": "Consultant - Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.manipalhospitals.com/whitefield/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Fortis Hospital (Bannerghatta Road)",
+      "type": "private",
+      "address": "154/9, Bannerghatta Road, Opp. IIM-B, Bengaluru, Karnataka 560076",
+      "area": "Bannerghatta Road",
+      "lat": 12.894751,
+      "lng": 77.598676,
+      "phone": "8588821676",
+      "email": null,
+      "website": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+      "open_24x7": null,
+      "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified on scraped branch page, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr Narayan Hulse",
+          "qualification": null,
+          "specialty": "Orthopaedics",
+          "department": "Principal Director Orthopaedics",
+          "designation": "Principal Director Orthopaedics",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Mohan Keshavamurthy",
+          "qualification": null,
+          "specialty": "Urology",
+          "department": "Principal Director Urology",
+          "designation": "Principal Director Urology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Pallavi. V.R",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Principal Director Gynae Oncology",
+          "designation": "Principal Director Gynae Oncology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ramachandra C",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Principal Director Surgical Oncology",
+          "designation": "Principal Director Surgical Oncology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Murali R Chakravarthy",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Senior Director Anaesthesia",
+          "designation": "Senior Director Anaesthesia",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Fortis Hospital (Cunningham Road)",
+      "type": "private",
+      "address": "14, Cunningham Road, Bengaluru, Karnataka 560052",
+      "area": "Cunningham Road",
+      "lat": 12.988549,
+      "lng": 77.594574,
+      "phone": "9686860310",
+      "email": null,
+      "website": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+      "open_24x7": null,
+      "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified on scraped branch page, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. Niti Raizada",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Principal Director Medical Oncology",
+          "designation": "Principal Director Medical Oncology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Yesheswini .",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Principal Director Medical Oncology",
+          "designation": "Principal Director Medical Oncology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Mohan Keshavamurthy",
+          "qualification": null,
+          "specialty": "Urology",
+          "department": "Senior Director Urology",
+          "designation": "Senior Director Urology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Harsha",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Director Cardiology",
+          "designation": "Director Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Jayaprakash Shenthar",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Director Cardiology",
+          "designation": "Director Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Shankar Kalgudi",
+          "qualification": null,
+          "specialty": "Critical Care",
+          "department": "Director & HOD - Critical Care",
+          "designation": "Director & HOD - Critical Care",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Sridhara N",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Director Cardiology",
+          "designation": "Director Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Vivek Jawali",
+          "qualification": null,
+          "specialty": "Vascular Surgery",
+          "department": "Director & Hod Cardio Thoracic Vascular Surgery",
+          "designation": "Director & Hod Cardio Thoracic Vascular Surgery",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Darshan Kumar A Jain",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Additional Director Hand & Microsurgery",
+          "designation": "Additional Director Hand & Microsurgery",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ganesh B .",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Additional Director Surgical Oncology",
+          "designation": "Additional Director Surgical Oncology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Fortis Hospital (Rajajinagar)",
+      "type": "private",
+      "address": "111, West of Chord Road, Opp. Rajajinagar 1st Block Junction, Bengaluru, Karnataka 560086",
+      "area": "Rajajinagar",
+      "lat": 12.988165,
+      "lng": 77.554818,
+      "phone": "9538311144",
+      "email": null,
+      "website": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+      "open_24x7": null,
+      "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified on scraped branch page, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. K C Gurudev",
+          "qualification": null,
+          "specialty": "Nephrology",
+          "department": "Senior Consultant Nephrology",
+          "designation": "Senior Consultant Nephrology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Ramachandra Prabhu H D",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Senior Consultant Internal Medicine",
+          "designation": "Senior Consultant Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Srihari U S",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Senior Consultant Internal Medicine",
+          "designation": "Senior Consultant Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. VIKAS NAIK",
+          "qualification": null,
+          "specialty": "Neurology",
+          "department": "Consultant Neuro Surgery",
+          "designation": "Consultant Neuro Surgery",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Bhimasena Rao R S",
+          "qualification": null,
+          "specialty": "Pulmonology",
+          "department": "Consultant Pulmonology",
+          "designation": "Consultant Pulmonology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. G R Manjunath",
+          "qualification": null,
+          "specialty": "Urology",
+          "department": "Consultant Urology",
+          "designation": "Consultant Urology",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Gaurav M",
+          "qualification": null,
+          "specialty": "Orthopaedics",
+          "department": "Consultant Orthopaedics",
+          "designation": "Consultant Orthopaedics",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Harshitha R",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Consultant Internal Medicine",
+          "designation": "Consultant Internal Medicine",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Krishna Murthy N",
+          "qualification": null,
+          "specialty": "ENT",
+          "department": "Consultant Ent",
+          "designation": "Consultant Ent",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Lakkanna S",
+          "qualification": null,
+          "specialty": "General Surgery",
+          "department": "Consultant General Surgery",
+          "designation": "Consultant General Surgery",
+          "photo_url": null,
+          "source_url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Gleneagles Hospital (Kengeri)",
+      "type": "private",
+      "address": "Uttarahalli Main Road, Kengeri, Bengaluru, Karnataka 560060",
+      "area": "Kengeri",
+      "lat": 12.90339,
+      "lng": 77.49777,
+      "phone": "+918024242424",
+      "email": null,
+      "website": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+      "open_24x7": null,
+      "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified on scraped branch page, please call +918024242424",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr Anil Kumar B T",
+          "qualification": "MBBS, MD (General Medicine), DNB (Nephrology)",
+          "specialty": "Nephrology",
+          "department": "HOD and Sr Consultant - Nephrologist and Transplant Physician",
+          "designation": "HOD and Sr Consultant - Nephrologist and Transplant Physician",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Ravindranath Reddy D R",
+          "qualification": "MBBS, MD (Internal Medicine), DM (Cardiology)",
+          "specialty": "Cardiology",
+          "department": "HOD & Sr Consultant - Interventional Cardiology",
+          "designation": "HOD & Sr Consultant - Interventional Cardiology",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Mathangi J",
+          "qualification": "MBBS, DMRT, DNB",
+          "specialty": "Oncology",
+          "department": "Sr Consultant & In-charge - Radiation Oncologist",
+          "designation": "Sr Consultant & In-charge - Radiation Oncologist",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Narendra S",
+          "qualification": "MBBS, MS (Gen Surgery), M.Ch (Urology)",
+          "specialty": "Nephrology",
+          "department": "HOD & Sr Consultant - Urology and Renal Transplant Surgery",
+          "designation": "HOD & Sr Consultant - Urology and Renal Transplant Surgery",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Naveen M A",
+          "qualification": "MBBS, MS, MCh (Neuro), FMAS, FMISS (Seoul), FASS (USA), Fellow Skull base Endoscopy (USA)",
+          "specialty": "Orthopaedics",
+          "department": "HOD & Sr Consultant - Minimal Access Brain and Spine Surgery",
+          "designation": "HOD & Sr Consultant - Minimal Access Brain and Spine Surgery",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Basavaraj C M",
+          "qualification": "MBBS, D Ortho, DNB (Ortho), MRCS (Glasgow), FRCS (Trauma and Ortho), Fellowship in Arthroplasty (UK)",
+          "specialty": "Orthopaedics",
+          "department": "HOD & Sr Consultant - Orthopaedic Specialist & Joint Replacement Surgery",
+          "designation": "HOD & Sr Consultant - Orthopaedic Specialist & Joint Replacement Surgery",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Krishna Shama Rao",
+          "qualification": "MBBS, FRCS (Ed), MDS, FDSRCS (UK)",
+          "specialty": "Dentistry",
+          "department": "Sr Consultant - Cosmetic & Cranio -Maxillofacial Surgeon",
+          "designation": "Sr Consultant - Cosmetic & Cranio -Maxillofacial Surgeon",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Gleneagles Hospital (Richmond Road)",
+      "type": "private",
+      "address": "5/5, Richmond Road, Bengaluru, Karnataka 560025",
+      "area": "Richmond Road",
+      "lat": 12.96555,
+      "lng": 77.60039,
+      "phone": "+918046694311",
+      "email": null,
+      "website": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+      "open_24x7": null,
+      "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not quantified on scraped branch page, please call +918046694311",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr Ruby Ahuja Sachdev",
+          "qualification": "MBBS, MSc in Non-Surgical Facial",
+          "specialty": "Dermatology",
+          "department": "Aesthetics, Anglia Ruskin University, UK Aesthetics Physician",
+          "designation": "Aesthetics, Anglia Ruskin University, UK Aesthetics Physician",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Venkatesh Vikram H C",
+          "qualification": "MBBS, DNB, MRCSEd (Edin., U.K.), FMAS, FAIS.",
+          "specialty": "General Medicine",
+          "department": "Consultant &ndash; General & Minimal Access Surgery",
+          "designation": "Consultant &ndash; General & Minimal Access Surgery",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Karthik Gajapathy",
+          "qualification": "MBBS, DNB (Ortho)",
+          "specialty": "Orthopaedics",
+          "department": "Sr Consultant - Orthopaedic and Joint Replacement Surgery",
+          "designation": "Sr Consultant - Orthopaedic and Joint Replacement Surgery",
+          "photo_url": null,
+          "source_url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "Cloudnine Hospital (Jayanagar)",
+      "type": "private",
+      "address": "1533, 9th Main, 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
+      "area": "Jayanagar 3rd Block",
+      "lat": 12.933863,
+      "lng": 77.583034,
+      "phone": "+91 80 6673 2263",
+      "email": null,
+      "website": "https://www.cloudninecare.com/centre/jayanagar",
+      "open_24x7": null,
+      "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Maternity & Paediatric specialty centre — please call +91 80 6673 2263",
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "NICU & PICU listed on cloudninecare.com",
+          "source_url": "https://www.cloudninecare.com/service-types/nicu-hospital",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr. R. Kishore Kumar",
+          "qualification": "MBBS, DCH(Mysore), MD (Paed. Gold Medallist), DCH (London), MRCP (Paed.), MRCPCH (UK), FRCPCH (UK), FRCPI, FRCP (Australia)",
+          "specialty": "Paediatrics",
+          "department": "Pediatrician & Neonatologist",
+          "designation": "Pediatrician & Neonatologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Prakash Kini",
+          "qualification": "MBBS, DGO, MD (OBGYN)",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Padmini Isaac",
+          "qualification": "MBBS, DGO, MD (OBG)",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Brunda Channapa",
+          "qualification": "MBBS, MD, DGO, MRCOG (UK), FRCOG",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Aruna Muralidhar",
+          "qualification": "MD, MRCOG, FRCOG, FICM, FICOG",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Poornima Murthy",
+          "qualification": "MBBS, DGO, DNB (OBGYN)",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Leela Bhagavan",
+          "qualification": "MBBS",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Jyothsna Madan",
+          "qualification": "MBBS, MD",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr Tanuja H",
+          "qualification": "MBBS, DGO & DNB",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Kavitha P.M",
+          "qualification": "MBBS, DNB",
+          "specialty": "Gynaecology & Obstetrics",
+          "department": "Obstetrician and Gynaecologist",
+          "designation": "Obstetrician and Gynaecologist",
+          "photo_url": null,
+          "source_url": "https://www.cloudninecare.com/centre/jayanagar",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "SPARSH Hospital (Infantry Road)",
+      "type": "private",
+      "address": "146, Infantry Road, Vasanth Nagar, Bengaluru, Karnataka 560001",
+      "area": "Infantry Road",
+      "lat": 12.98333,
+      "lng": 77.594536,
+      "phone": "080-61222000",
+      "email": null,
+      "website": "https://www.sparshhospital.com",
+      "open_24x7": null,
+      "source_url": "https://www.sparshhospital.com/doctors/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency Medicine department listed on sparshhospital.com",
+          "source_url": "https://www.sparshhospital.com/specialities/emergency-medicine/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Critical Care Medicine listed on sparshhospital.com",
+          "source_url": "https://www.sparshhospital.com/specialities/critical-care-medicine/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-61222000",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "(Prof.) Dr. Linu Abraham Jacob",
+          "qualification": null,
+          "specialty": "Oncology",
+          "department": "Oncology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. (Prof) Ranjan Shetty",
+          "qualification": null,
+          "specialty": "Cardiology",
+          "department": "Cardiac Sciences",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Aadithya Rangarajan",
+          "qualification": null,
+          "specialty": "Plastic Surgery",
+          "department": "Institute of Cosmetology and Cosmetic Surgery",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    },
+    {
+      "name": "SPARSH Hospital (Sarjapur Road)",
+      "type": "private",
+      "address": "Sarjapur Road, Bengaluru, Karnataka 560035",
+      "area": "Sarjapur Road",
+      "lat": 12.920403,
+      "lng": 77.665378,
+      "phone": "080-61222000",
+      "email": null,
+      "website": "https://www.sparshhospital.com/hospitals/sparsh-hospital-sarjapur-road/",
+      "open_24x7": null,
+      "source_url": "https://www.sparshhospital.com/doctors/",
+      "verified_on": "2026-12-03",
+      "data_quality": "verified",
+      "services": {
+        "Emergency Department": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Emergency Medicine doctor listed at Sarjapur Road",
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "ICU": {
+          "available": true,
+          "total": null,
+          "free": null,
+          "notes": "Critical Care Medicine listed on sparshhospital.com",
+          "source_url": "https://www.sparshhospital.com/specialities/critical-care-medicine/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified"
+        },
+        "Ambulance Services": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call 080-61222000",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Blood Bank": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        },
+        "Pharmacy": {
+          "available": null,
+          "total": null,
+          "free": null,
+          "notes": "Not listed publicly, please call",
+          "source_url": "https://www.sparshhospital.com/contact-us/",
+          "verified_on": "2026-12-03",
+          "data_quality": "partial"
+        }
+      },
+      "doctors": [
+        {
+          "name": "Dr Suhas Aithal S",
+          "qualification": null,
+          "specialty": "General Medicine",
+          "department": "Radiology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Aasima Boxwalla",
+          "qualification": null,
+          "specialty": "Gastroenterology",
+          "department": "Gastroenterology",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        },
+        {
+          "name": "Dr. Adarsh Nath",
+          "qualification": null,
+          "specialty": "Emergency Medicine",
+          "department": "Emergency Medicine",
+          "designation": "Consultant",
+          "photo_url": null,
+          "source_url": "https://www.sparshhospital.com/doctors/",
+          "verified_on": "2026-12-03",
+          "data_quality": "verified",
+          "timings": []
+        }
+      ]
+    }
+  ]
+}

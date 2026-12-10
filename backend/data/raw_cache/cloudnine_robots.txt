@@ -1,0 +1,47 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: MetaBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: NeevaBot
+Allow: /
+
+User-agent: YouChatBot
+Allow: /
+
+User-agent: *
+Disallow: /*?utm_source=
+Disallow: /*?utm_medium=
+Disallow: /*?utm_campaign=
+Disallow: /*_page=
+Disallow: /*?a5710cfa_page=
+Disallow: /*?9b551ee2_page=
+Disallow: /*?*_page=
+Disallow: /*?*
+
+Sitemap: https://www.cloudninecare.com/sitemap.xml
+
+
+Sitemap: https://www.cloudninecare.com/sitemap.xml

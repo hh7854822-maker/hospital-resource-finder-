@@ -1,0 +1,16 @@
+{
+  "name": "Hospital Resource Finder",
+  "short_name": "HospFinder",
+  "description": "Find nearby hospitals and available emergency, ICU, ambulance, blood bank, and pharmacy services before travelling.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0f5ea8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

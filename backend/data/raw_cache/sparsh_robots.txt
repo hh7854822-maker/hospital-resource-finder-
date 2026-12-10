@@ -1,0 +1,25 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/themes/
+Allow: /wp-content/uploads/
+Disallow: /category/
+Disallow: /tag/
+Disallow: /author/
+Disallow: /page/
+Disallow: /archives/
+Disallow: /?*
+Disallow: /search/
+Disallow: /cgi-bin/
+Disallow: /feed/
+Disallow: /comments/
+Disallow: */trackback/
+Disallow: /xmlrpc.php
+Disallow: /wp-json/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /DB-local/
+Disallow: /campaigns/
+Allow: /campaigns/world-heart-day-2026/
+
+Sitemap: https://www.sparshhospital.com/sitemap_index.xml

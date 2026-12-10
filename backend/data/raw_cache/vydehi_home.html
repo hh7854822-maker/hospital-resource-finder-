@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- <marquee behavior="scroll" class="scroll">Greetings, Vydehi Family. We upgraded to Zoho mail, a new secure server,
+    for our mailbox. Please click the following link:
+    <a style="color: black" href="https://mail.vimsmail.com">https://mail.vimsmail.com</a>. We've updated the link and
+    added a
+    <a style="color: black" href="assets/img/How to login to Vydehi Mail box.pdf">document</a>
+    with step-by-step instructions on how to log in. Please log in using your
+    previous VIMSMAIL addresses, and if you have any questions, call IT
+    Support or the department HOD. Extension No's: 1. 1399 2. 1887 3.
+    1475
+  </marquee> -->
+  <meta charset="UTF-8">
+  <link rel="icon" href="assets/img/vydehi-logo.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/fontawesome-free-5.15.1-web/css/all.css" />
+  <title>Vydehi Institute Of Medical Sciences And Research Centre</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Vydehi Institute of Medical Sciences and Research Centre is in Whitefield, Bangalore, India. It is an independent medical institute dedicated to education, research and patient care." />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-29805965-1"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var popup = document.getElementById('loading-popup');
+      var closeButton = document.getElementById('close-button');
+
+      // Close the popup when the close button is clicked
+      closeButton.addEventListener('click', function () {
+        popup.style.display = 'none';
+      });
+    });
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "UA-29805965-1");
+  </script>
+  <style>
+    .loading-popup {
+      display: flex;
+      /* Displayed by default */
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 9999;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      /* Added to stack items vertically */
+    }
+.vims_links{
+  margin-bottom: 2%;
+  margin-left: 3%;
+}
+    .loading-popup img {
+      width: auto;
+      height: auto;
+      /* Add spacing between image and text */
+    }
+
+    .close-button {
+      padding: 5px;
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+    margin-left: 850px;
+    }
+
+    .loading-icon {
+      border: 8px solid #f3f3f3;
+      border-top: 8px solid #3498db;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    body {
+      background-image: url("assets/img/landingimage.jpg");
+      max-width: 100% !important;
+      background-size: cover;
+      background-attachment: scroll;
+      background-repeat: no-repeat;
+      margin: 0% !important;
+      padding: 0% !important;
+      line-height: 1.2;
+    }
+
+    svg {
+      color: #049b9e;
+      font-size: 30px !important;
+    }
+
+    .site_logo {
+      margin-left: 9%;
+      margin-top: 5%;
+      height: 46%;
+      width: 3%;
+    }
+
+    .vydehi_site {
+      font-size: 3vw;
+      color: #049b9e;
+      margin-left: 6%;
+      margin-top: 1%;
+    }
+
+    .vydehi_ptag {
+      margin-left: 7%;
+      margin-top: 1%;
+      margin-bottom: 0%;
+      color: gray;
+      font-size: 1vw;
+      font-weight: 700;
+    }
+
+    .svg-inline--fa.fa-w-14 {
+      width: 4vw;
+    }
+
+    .svg-inline--fa.fa-w-16 {
+      width: 2vw;
+    }
+
+    .svg-inline--fa.fa-w-20 {
+      width: 4vw;
+    }
+
+    svg {
+      color: #049b9e;
+      font-size: 3vw !important;
+    }
+
+    .hospital_h2 {
+      font-size: 30px;
+      margin-top: 0%;
+      margin-left: 0%;
+      color: #049b9e;
+      font-weight: 700;
+    }
+
+    .college_h2 {
+      font-size: 30px;
+      margin-top: 0%;
+      margin-left: 0%;
+      color: #049b9e;
+      font-weight: 700;
+    }
+
+    .site_hospital {
+      margin-top: 2%;
+      margin-left: 2%;
+    }
+
+    .site_grad {
+      margin-top: 2%;
+      margin-left: 2%;
+    }
+
+    .site_arrow {
+      margin-top: 3%;
+    margin-left: 0.5% !important;
+    margin-bottom: -0.5%;
+    }
+
+    .site_arrow1 {
+      margin-top: 45px;
+      margin-left: 30px;
+    }
+
+    hr {
+      margin-top: 0%;
+      margin-left: 7%;
+      margin-bottom: 1%;
+      border-top: 0.2vw solid #ffc107;
+    }
+
+    .scroll {
+      background-color: #17a2b8;
+      color: white;
+      padding-top: 2px;
+      padding-bottom: 3px;
+      font-size: 15px;
+    }
+
+    .btn-info {
+      color: #fff;
+      background-color: #17a2b8;
+      border-color: #17a2b8;
+      margin-left: 6%;
+      margin-top: 0%;
+      margin-bottom: -3%;
+      padding: 0.3% 1% 0.3% 1%;
+      font-size: 50%;
+    }
+
+    P {
+      margin-top: 0%;
+      margin-bottom: -2%;
+    }
+
+    /* .b{
+  font-size: 24px;
+} */
+
+    /* p {
+    margin-top: 10px;
+ margin-bottom: 50px; 
+} */
+
+    .sub_content {
+      width: 24%;
+      border: 1px solid;
+      text-align: left;
+      margin-left: 2%;
+      margin-top: 1%;
+      padding: 1% 0% 1% 1%;
+      position: relative;
+      font-size: 15px;
+    }
+
+    .main_content {
+      text-align: left !important;
+      position: sticky;
+      margin-left: 0%;
+      padding-left: 0%;
+    }
+
+    .card {
+      width: 28rem;
+      margin-left: 2rem;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 320px) and (max-width: 608px) {
+      body {
+        background-image: url("assets/img/vimsmobile.png");
+        background-size: 100% 100% !important;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        height: 100vh;
+      }
+
+      p {
+        font-size: 7px !important;
+      }
+
+      .site_logo {
+        margin-left: 8%;
+        margin-top: 20%;
+        font-size: 18px;
+        width: 7%;
+      }
+
+      .btn_info {
+      
+        margin-left: 2%;
+        font-size: 2vw;
+      }
+
+      .vydehi_site {
+        margin-left: 4%;
+        font-size: 18px;
+      }
+
+      .vydehi_ptag {
+        margin-left: 6%;
+        font-size: 18px;
+      }
+
+      hr {
+        margin-bottom: 4%;
+        margin-left: 6%;
+        width: 15%;
+      }
+
+      .hospital_h2 {
+        margin-left: 2%;
+        font-size: 18px;
+      }
+
+      .main_content{
+        margin-top: 35%;
+      }
+
+      .college_h2 {
+        margin-left: 3%;
+        font-size: 18px;
+      }
+
+      .close-button {
+      padding: 5px;
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+    margin-left: 0px;
+    }
+
+
+    }
+
+    @media only screen and (max-width: 608px) and (max-width: 768px) {
+
+      body {
+        background-image: url("assets/img/vimsmobile.png");
+        background-size: 100% 100% !important;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        height: 100vh;
+      }
+      .sub_content {
+        font-size: 1vw;
+      }
+
+      .hospital_h2 {
+        font-size: 2vw;
+      }
+
+      .college_h2 {
+        font-size: 2vw;
+      }
+
+      .btn-info {
+        font-size: 2vw;
+      }
+
+      .scroll {
+        background-color: #17a2b8;
+        color: white;
+        padding-top: 2px;
+        padding-bottom: 3px;
+        font-size: 12px;
+      }
+      
+      .loading-popup img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    @media only screen and (max-width: 320px) {
+      b {
+        font-size: 10px;
+      }
+
+      .sub_content {
+        font-size: 8px;
+      }
+
+      .main_content{
+        margin-top: 35%;
+      }
+      .scroll {
+        background-color: #17a2b8;
+        color: white;
+        padding-top: 2px;
+        padding-bottom: 3px;
+        font-size: 15px;
+      }
+    }
+
+    @media all and (max-width: 1200px) and (min-width: 800px) {
+
+      /* Change Resolutions Here */
+      b {
+        font-size: 12px;
+      }
+
+      .scroll {
+        background-color: #17a2b8;
+        color: white;
+        padding-top: 2px;
+        padding-bottom: 3px;
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+ <!--<div id="loading-popup" class="loading-popup">
+    <button id="close-button" class="close-button">Close×</button>
+    <a href="https://vymakdegree.com" target="_blank"><img src="assets/img/vymak.jpg" alt="Loading Image"></a>
+     <img src="assets/img/vymak.jpg" alt="Loading Image"> -->
+    <!-- <p>Loading...</p> -->
+	    <!--</div>-->
+
+  <!-- Your website content goes here -->
+
+  
+  <div class="main_content" style="margin-bottom:1%">
+    <img class="site_logo" src="assets/img/logo.png" />
+    <h3 class="vydehi_site">Vydehi</h3>
+    <p class="vydehi_ptag">Welcomes you</p>
+    <!-- <hr size="1" width="3%" color="red" /> -->
+  
+    <div class="vims_links">
+
+	
+      <a class="text-decoration-none" href="vims-hospital" target="_blank"><span class="hospital_h2"><i
+            class="far fa-hospital site_hospital"></i> &nbsp; Hospital<i
+            class="fas fa-arrow-circle-right site_arrow"></i></span></a><br>
+      <a class="text-decoration-none" href="education" target="_blank"><span class="college_h2"><i
+            class="fas fa-graduation-cap site_grad"></i> &nbsp;&nbsp;College
+          <i class="fas fa-arrow-circle-right site_arrow"></i></span></a><br>      
+    </div>
+    <div class="btn_info">
+      <!-- <a class="btn-info" href="./pdf/NMC-College-Information-proforma-07-01-2022.pdf" target="_blank">
+        NMC, Pro-forma information<br /></a> -->
+      <!-- <a class="text-decoration-none" style ="font-size: 26px;" href="pdf/NMC-College-Information-proforma-07-01-2022.pdf" target="_blank">NMC, Pro-forma for display of </a><br>
+    <a class="text-decoration-none" style ="font-size: 26px;" href="pdf/NMC-College-Information-proforma-07-01-2022.pdf" target="_blank">information on the college website</a><br>
+    <a class="text-decoration-none" style ="font-size: 26px;" href="pdf/NMC-College-Information-proforma-07-01-2022.pdf" target="_blank">updated on 07-01-2022</a><br> -->
+    </div>
+    <!-- <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Hospital Administration Contact</h5>
+        <p class="card-text">
+        <p>The NEET qualified candidates who are interested in joining MD Hospital Administration at Vydehi Institute of
+          Medical Sciences and Research Centre, Bangalore.</p>
+        <br><strong>Please contact</strong>
+        Dr. K Ravi Babu, Chief Administrative Officer, Prof. & HOD, Department of Hospital Administration - <a
+          href="tel:+919490295050">+919490295050</a></p>
+        </p>
+      </div>
+    </div> -->
+    <!-- <div class="sub_content">
+      <p><b>MD Hospital Administration Seat</b></p><br>
+      <p>The NEET qualified candidates who are interested in joining MD Hospital Administration at Vydehi Institute of
+        Medical Sciences and Research Centre, Bangalore.</p>
+      <br><strong>Please contact</strong>
+      Dr. K Ravi Babu, Chief Administrative Officer, Prof. & HOD, Department of Hospital Administration - <a
+        href="tel:+919490295050">+919490295050</a></p>
+    </div> -->
+
+    <!--    <div class="sub_content">
+      <p><b>Students Parents Teachers Meet 2023</b></p><br>
+      <p>Parent Teacher Meeting for First, Second and Third Year MBBS Students on August 21st to August 24th, 2023</p>
+      <br><br>
+
+      <a href="https://vims.ac.in/education/parents-meeting/"><button
+          style="background-color: #199c9d; color: white; border: 0px; padding: 2%; border-radius: 5px;">Parents Meeting
+          Schedule Now</button></a>
+    </div>
+  </div> -->
+
+  <script>  
+// if(window.location.href === 'https://www.vims.acin'){
+// window.location.href = "https://vims.ac.in/"
+	} 
+ </script> 
+
+
+
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/fontawesome-free-5.15.1-web/js/all.js"></script>
+</body>
+
+</html>

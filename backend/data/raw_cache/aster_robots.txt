@@ -1,0 +1,143 @@
+#
+# robots.txt
+#
+# This file is to prevent the crawling and indexing of certain parts
+# of your site by web crawlers and spiders run by sites like Yahoo!
+# and Google. By telling these "robots" where not to go on your site,
+# you save bandwidth and server resources.
+#
+# This file will be ignored unless it is at the root of your host:
+# Used:    https://url.uk.m.mimecastprotect.com/s/BfZ3CK5qns8GZlzSXcxs5x7-G?domain=example.com
+# Ignored: https://url.uk.m.mimecastprotect.com/s/rFvqCL5rosNZlAyTxf5syTqTQ?domain=example.com
+#
+# For more information about the robots.txt standard, see:
+# https://url.uk.m.mimecastprotect.com/s/XIdpCM5vpsxAvgMt7hLs8d0vB?domain=robotstxt.org
+
+User-agent: *
+# CSS, JS, Images
+Allow: /core/*.css$
+Allow: /core/*.css?
+Allow: /core/*.js$
+Allow: /core/*.js?
+Allow: /core/*.gif
+Allow: /core/*.jpg
+Allow: /core/*.jpeg
+Allow: /core/*.png
+Allow: /core/*.svg
+Allow: /profiles/*.css$
+Allow: /profiles/*.css?
+Allow: /profiles/*.js$
+Allow: /profiles/*.js?
+Allow: /profiles/*.gif
+Allow: /profiles/*.jpg
+Allow: /profiles/*.jpeg
+Allow: /profiles/*.png
+Allow: /profiles/*.svg
+
+# Directories
+Disallow: /core/
+Disallow: /profiles/
+
+# Files
+Disallow: /README.txt
+Disallow: /web.config
+
+# Paths (clean URLs)
+Disallow: /admin/
+Disallow: /comment/reply/
+Disallow: /filter/tips
+Disallow: /node/add/
+Disallow: /search/
+Disallow: /user/register
+Disallow: /user/password
+Disallow: /user/login
+Disallow: /user/logout
+Disallow: /node/
+Disallow: /node
+
+# Paths (no clean URLs)
+Disallow: /index.php/admin/
+Disallow: /index.php/comment/reply/
+Disallow: /index.php/filter/tips
+Disallow: /index.php/node/add/
+Disallow: /index.php/search/
+Disallow: /index.php/user/password
+Disallow: /index.php/user/register
+Disallow: /index.php/user/login
+Disallow: /index.php/user/logout
+Disallow: /consultation-type/
+Disallow: /languages_known/
+Disallow: /facility/
+Disallow: /doctors/location/
+Disallow: /doctors/services/
+Disallow: /doctors/consultation-type/
+Disallow: /doctors/languages_known/
+Disallow: /hospital-specific-speciality
+Disallow: /book-appointment
+
+#Paths (Self-forming pages)
+Disallow: /hospitals/speciality/
+Disallow: /hospitals/facility/ 
+Disallow: /hospitals/service/ 
+Disallow: /specialities/speciality/ 
+
+Disallow: /specialities/hospital/aster-whitefield-bangalore-5207/
+Disallow: /specialities/hospital/aster-aadhar-kolhapur-162/*
+Disallow: /specialities/hospital/aster-cmi-bangalore-2146/*
+Disallow: /specialities/hospital/aster-g-madegowda-hospital-6683/*
+Disallow: /specialities/hospital/aster-medcity-kochi-2688/*
+Disallow: /specialities/hospital/aster-mims-calicut-1678/*
+Disallow: /specialities/hospital/aster-mims-kannur-1300/*
+Disallow: /specialities/hospital/aster-mims-kottakkal-50/*
+Disallow: /specialities/hospital/aster-mother-areekode-5502/*
+Disallow: /specialities/hospital/aster-narayanadri-tirupati-6083/*
+Disallow: /specialities/hospital/aster-pmf-kollam-7375/*
+Disallow: /specialities/hospital/aster-prime-hyderabad-49/*
+Disallow: /specialities/hospital/aster-ramesh-guntur-1965/*
+Disallow: /specialities/hospital/aster-ramesh-ongole-1968/*
+Disallow: /specialities/hospital/aster-ramesh-vijayawada-main-1966/*
+Disallow: /specialities/hospital/aster-ramesh-vijayawada-mg-road-1967/*
+Disallow: /specialities/hospital/aster-rv-bangalore-2077/*
+Disallow: /specialities/hospital/aster-whitefield-bangalore-14893/*
+Disallow: /specialities/hospital/aster-women-children-bangalore-1640/*
+
+Disallow: /health-packages/hospital/aster-aadhar-kolhapur-162/*
+Disallow: /health-packages/hospital/aster-cmi-bangalore-2146/*
+Disallow: /health-packages/hospital/aster-medcity-kochi-2688/*
+Disallow: /health-packages/hospital/aster-mims-calicut-1678/*
+Disallow: /health-packages/hospital/aster-mims-kannur-1300/*
+Disallow: /health-packages/hospital/aster-mims-kottakkal-50/*
+Disallow: /health-packages/hospital/aster-mother-areekode-5502/*
+Disallow: /health-packages/hospital/aster-narayanadri-tirupati-6083/*
+Disallow: /health-packages/hospital/aster-pmf-kollam-7375/*
+Disallow: /health-packages/hospital/aster-prime-hyderabad-49/*
+Disallow: /health-packages/hospital/aster-ramesh-ongole-1968/*
+Disallow: /health-packages/hospital/aster-rv-bangalore-2077/*
+Disallow: /health-packages/hospital/aster-whitefield-bangalore-14893/*
+Disallow: /health-packages/hospital/aster-women-children-bangalore-1640/*
+Disallow: /health-packages/hospital/aster-whitefield-bangalore-5207/
+
+Disallow: /center-of-excellences/hospital/aster-aadhar-kolhapur-162/*
+Disallow: /center-of-excellences/hospital/aster-cmi-bangalore-2146/*
+Disallow: /center-of-excellences/hospital/aster-g-madegowda-hospital-6683/*
+Disallow: /center-of-excellences/hospital/aster-medcity-kochi-2688/*
+Disallow: /center-of-excellences/hospital/aster-mims-calicut-1678/*
+Disallow: /center-of-excellences/hospital/aster-mims-kannur-1300/*
+Disallow: /center-of-excellences/hospital/aster-mims-kottakkal-50/*
+Disallow: /center-of-excellences/hospital/aster-mother-areekode-5502/*
+Disallow: /center-of-excellences/hospital/aster-narayanadri-tirupati-6083/*
+Disallow: /center-of-excellences/hospital/aster-pmf-kollam-7375/*
+Disallow: /center-of-excellences/hospital/aster-prime-hyderabad-49/*
+Disallow: /center-of-excellences/hospital/aster-ramesh-vijayawada-main-1966/*
+Disallow: /center-of-excellences/hospital/aster-rv-bangalore-2077/*
+Disallow: /center-of-excellences/hospital/aster-whitefield-bangalore-14893/*
+Disallow: /center-of-excellences/hospital/aster-women-children-bangalore-1640/*
+Disallow: /center-of-excellences/hospital/aster-whitefield-bangalore-5207-8404?page=1
+Disallow: /center-of-excellences/hospital/aster-whitefield-bangalore-5207
+
+
+Disallow: /tags/
+Disallow: /media/
+
+Sitemap: https://www.asterhospitals.in/sitemap.xml
+Sitemap: https://3.6.59.12/sitemap.xml

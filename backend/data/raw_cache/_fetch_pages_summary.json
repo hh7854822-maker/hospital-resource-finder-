@@ -1,0 +1,385 @@
+[
+  {
+    "slug": "nimhans",
+    "kind": "contact",
+    "url": "https://www.nimhans.ac.in/contact-us",
+    "status": 200,
+    "finalUrl": "https://www.nimhans.ac.in/contact-us",
+    "bytes": 44120,
+    "error": null
+  },
+  {
+    "slug": "nimhans",
+    "kind": "emergency",
+    "url": "https://www.nimhans.ac.in/patient-care/emergency-services",
+    "status": 200,
+    "finalUrl": "https://www.nimhans.ac.in/patient-care/emergency-services",
+    "bytes": 62256,
+    "error": null
+  },
+  {
+    "slug": "nimhans",
+    "kind": "doctors",
+    "url": "https://www.nimhans.ac.in/faculty",
+    "status": 200,
+    "finalUrl": "https://www.nimhans.ac.in/faculty",
+    "bytes": 40888,
+    "error": null
+  },
+  {
+    "slug": "jayadeva",
+    "kind": "contact",
+    "url": "https://jayadevacardiology.com/contact_us.html",
+    "status": 200,
+    "finalUrl": "https://jayadevacardiology.com/contact_us.html",
+    "bytes": 56374,
+    "error": null
+  },
+  {
+    "slug": "jayadeva",
+    "kind": "doctors",
+    "url": "https://jayadevacardiology.com/opd_days_doctors.html",
+    "status": 200,
+    "finalUrl": "https://jayadevacardiology.com/opd_days_doctors.html",
+    "bytes": 17678,
+    "error": null
+  },
+  {
+    "slug": "igich",
+    "kind": "doctors",
+    "url": "https://igich.in/doctors/",
+    "status": 200,
+    "finalUrl": "https://igich.in/doctors/",
+    "bytes": 43649,
+    "error": null
+  },
+  {
+    "slug": "igich",
+    "kind": "contact",
+    "url": "https://igich.in/contact-us/",
+    "status": 200,
+    "finalUrl": "https://igich.in/contact-us/",
+    "bytes": 43651,
+    "error": null
+  },
+  {
+    "slug": "bengaluruurban",
+    "kind": "hospitals_list",
+    "url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+    "status": 200,
+    "finalUrl": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/",
+    "bytes": 184793,
+    "error": null
+  },
+  {
+    "slug": "bengaluruurban",
+    "kind": "hospitals_list_p2",
+    "url": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+    "status": 200,
+    "finalUrl": "https://bengaluruurban.nic.in/en/public-utility-category/hospitals/page/2/",
+    "bytes": 169711,
+    "error": null
+  },
+  {
+    "slug": "stjohns",
+    "kind": "doctors",
+    "url": "https://www.stjohns.in/faculty-staff",
+    "status": 200,
+    "finalUrl": "https://www.stjohns.in/faculty-staff",
+    "bytes": 322074,
+    "error": null
+  },
+  {
+    "slug": "stjohns",
+    "kind": "hospital",
+    "url": "https://www.stjohns.in/hospital",
+    "status": 200,
+    "finalUrl": "https://www.stjohns.in/hospital/",
+    "bytes": 869419,
+    "error": null
+  },
+  {
+    "slug": "bbh",
+    "kind": "contact",
+    "url": "https://bbh.org.in/contact-us/",
+    "status": 404,
+    "finalUrl": "https://bbh.org.in/contact-us/",
+    "bytes": 61293,
+    "error": null
+  },
+  {
+    "slug": "bbh",
+    "kind": "doctors",
+    "url": "https://bbh.org.in/doctors/",
+    "status": 200,
+    "finalUrl": "https://bbh.org.in/doctors/",
+    "bytes": 71643,
+    "error": null
+  },
+  {
+    "slug": "bbh",
+    "kind": "departments",
+    "url": "https://bbh.org.in/departments/",
+    "status": 200,
+    "finalUrl": "https://bbh.org.in/departments-and-specialities/",
+    "bytes": 76468,
+    "error": null
+  },
+  {
+    "slug": "msrmh",
+    "kind": "home",
+    "url": "https://msrmh.com/",
+    "status": 0,
+    "bytes": 0,
+    "error": "fetch failed"
+  },
+  {
+    "slug": "msrmh",
+    "kind": "doctors",
+    "url": "https://msrmh.com/doctors/",
+    "status": 0,
+    "bytes": 0,
+    "error": "fetch failed"
+  },
+  {
+    "slug": "kims_blr",
+    "kind": "contact",
+    "url": "https://www.kimsbangalore.edu.in/contact-us/",
+    "status": 200,
+    "finalUrl": "https://www.kimsbangalore.edu.in/contact-us/",
+    "bytes": 47801,
+    "error": null
+  },
+  {
+    "slug": "kims_blr",
+    "kind": "departments",
+    "url": "https://www.kimsbangalore.edu.in/departments/",
+    "status": 200,
+    "finalUrl": "https://www.kimsbangalore.edu.in/departments/",
+    "bytes": 37981,
+    "error": null
+  },
+  {
+    "slug": "sssihms",
+    "kind": "contact",
+    "url": "https://whitefield.sssihms.org/contact-us/",
+    "status": 0,
+    "bytes": 0,
+    "error": "fetch failed"
+  },
+  {
+    "slug": "sssihms",
+    "kind": "departments",
+    "url": "https://whitefield.sssihms.org/departments/",
+    "status": 404,
+    "finalUrl": "https://whitefield.sssihms.org/departments/",
+    "bytes": 119206,
+    "error": null
+  },
+  {
+    "slug": "sankara",
+    "kind": "bengaluru",
+    "url": "https://www.sankaraeye.com/bengaluru",
+    "status": 404,
+    "finalUrl": "https://sankaraeye.com/bengaluru",
+    "bytes": 139579,
+    "error": null
+  },
+  {
+    "slug": "narayana_nethralaya",
+    "kind": "doctors_rajaji",
+    "url": "https://doctors.narayananethralaya.org/doctors-nn1-rajaji-nagar",
+    "status": 200,
+    "finalUrl": "https://doctors.narayananethralaya.org/doctors-nn1-rajaji-nagar/",
+    "bytes": 23871,
+    "error": null
+  },
+  {
+    "slug": "narayana_nethralaya",
+    "kind": "doctors_indira",
+    "url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar",
+    "status": 200,
+    "finalUrl": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+    "bytes": 23871,
+    "error": null
+  },
+  {
+    "slug": "sakra",
+    "kind": "contact",
+    "url": "https://www.sakraworldhospital.com/contact-us",
+    "status": 200,
+    "finalUrl": "https://www.sakraworldhospital.com/contact-us",
+    "bytes": 174549,
+    "error": null
+  },
+  {
+    "slug": "sakra",
+    "kind": "doctors",
+    "url": "https://www.sakraworldhospital.com/doctors",
+    "status": 200,
+    "finalUrl": "https://www.sakraworldhospital.com/doctors",
+    "bytes": 271254,
+    "error": null
+  },
+  {
+    "slug": "sakra",
+    "kind": "emergency",
+    "url": "https://www.sakraworldhospital.com/emergency-service",
+    "status": 200,
+    "finalUrl": "https://www.sakraworldhospital.com/emergency-service",
+    "bytes": 182684,
+    "error": null
+  },
+  {
+    "slug": "aster_cmi",
+    "kind": "branch",
+    "url": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+    "status": 200,
+    "finalUrl": "https://www.asterhospitals.in/hospitals/aster-cmi-bangalore",
+    "bytes": 432383,
+    "error": null
+  },
+  {
+    "slug": "aster_whitefield",
+    "kind": "branch",
+    "url": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+    "status": 200,
+    "finalUrl": "https://www.asterhospitals.in/hospitals/aster-whitefield-bangalore",
+    "bytes": 413742,
+    "error": null
+  },
+  {
+    "slug": "sagar",
+    "kind": "emergency",
+    "url": "https://sagarhospitals.in/health/emergency",
+    "status": 200,
+    "finalUrl": "https://www.sagarhospitals.in/health/emergency/",
+    "bytes": 1409770,
+    "error": null
+  },
+  {
+    "slug": "sagar",
+    "kind": "doctors",
+    "url": "https://www.sagarhospitals.in/doctors/",
+    "status": 0,
+    "bytes": 0,
+    "error": "This operation was aborted"
+  },
+  {
+    "slug": "sparsh",
+    "kind": "contact",
+    "url": "https://www.sparshhospital.com/contact-us/",
+    "status": 200,
+    "finalUrl": "https://www.sparshhospital.com/contact-us/",
+    "bytes": 96582,
+    "error": null
+  },
+  {
+    "slug": "sparsh",
+    "kind": "doctors",
+    "url": "https://www.sparshhospital.com/doctors/",
+    "status": 200,
+    "finalUrl": "https://www.sparshhospital.com/doctors/",
+    "bytes": 89379,
+    "error": null
+  },
+  {
+    "slug": "fortis_bg",
+    "kind": "branch",
+    "url": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+    "status": 200,
+    "finalUrl": "https://www.fortishealthcare.com/location/fortis-hospital-bg-road-bangalore",
+    "bytes": 675013,
+    "error": null
+  },
+  {
+    "slug": "fortis_cg",
+    "kind": "branch",
+    "url": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+    "status": 200,
+    "finalUrl": "https://www.fortishealthcare.com/location/fortis-hospital-cg-road-bangalore",
+    "bytes": 830450,
+    "error": null
+  },
+  {
+    "slug": "fortis_rajaji",
+    "kind": "branch",
+    "url": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+    "status": 200,
+    "finalUrl": "https://www.fortishealthcare.com/location/fortis-hospital-rajajinagar-bengaluru",
+    "bytes": 286499,
+    "error": null
+  },
+  {
+    "slug": "gleneagles_kengeri",
+    "kind": "branch",
+    "url": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+    "status": 200,
+    "finalUrl": "https://www.gleneagleshospitals.co.in/bengaluru/kengeri",
+    "bytes": 182762,
+    "error": null
+  },
+  {
+    "slug": "gleneagles_richmond",
+    "kind": "branch",
+    "url": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+    "status": 200,
+    "finalUrl": "https://www.gleneagleshospitals.co.in/bengaluru/richmond-road",
+    "bytes": 160910,
+    "error": null
+  },
+  {
+    "slug": "hosmat",
+    "kind": "contact",
+    "url": "https://hosmathospitals.com/contact-us/",
+    "status": 200,
+    "finalUrl": "https://hosmathospitals.com/contact-us/",
+    "bytes": 121389,
+    "error": null
+  },
+  {
+    "slug": "hosmat",
+    "kind": "doctors",
+    "url": "https://hosmathospitals.com/doctors/",
+    "status": 200,
+    "finalUrl": "https://hosmathospitals.com/doctors/",
+    "bytes": 267657,
+    "error": null
+  },
+  {
+    "slug": "manipal_oar",
+    "kind": "branch",
+    "url": "https://www.manipalhospitals.com/oldairportroad/",
+    "status": 200,
+    "finalUrl": "https://www.manipalhospitals.com/oldairportroad/",
+    "bytes": 287679,
+    "error": null
+  },
+  {
+    "slug": "manipal_whitefield",
+    "kind": "branch",
+    "url": "https://www.manipalhospitals.com/whitefield/",
+    "status": 200,
+    "finalUrl": "https://www.manipalhospitals.com/whitefield/",
+    "bytes": 263951,
+    "error": null
+  },
+  {
+    "slug": "cloudnine_jayanagar",
+    "kind": "branch",
+    "url": "https://www.cloudninecare.com/centre/jayanagar",
+    "status": 200,
+    "finalUrl": "https://www.cloudninecare.com/centre/jayanagar",
+    "bytes": 577655,
+    "error": null
+  },
+  {
+    "slug": "vydehi",
+    "kind": "hospital",
+    "url": "https://vims.ac.in/hospital/",
+    "status": 404,
+    "finalUrl": "https://vims.ac.in/hospital/",
+    "bytes": 273,
+    "error": null
+  }
+]

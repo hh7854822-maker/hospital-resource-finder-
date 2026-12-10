@@ -1,0 +1,57 @@
+{
+  "jayadeva_opd": {
+    "url": "https://jayadevacardiology.com/opd_days_doctors.html",
+    "title": "Jayadeva Institute of Cardiovascular Sciences and Research, Bangalore",
+    "textLen": 1576
+  },
+  "bbh_doctors_live": {
+    "url": "https://bbh.org.in/doctors/",
+    "title": "Doctor – Bangalore Baptist Hospital",
+    "textLen": 1727
+  },
+  "nn_rajaji_live": {
+    "url": "https://doctors.narayananethralaya.org/doctors-nn1-rajaji-nagar/",
+    "title": "Our Doctors – Narayana Nethralaya Rajajinagar, Bengaluru | Eye Specialists",
+    "textLen": 2001
+  },
+  "nn_indira_live": {
+    "url": "https://doctors.narayananethralaya.org/doctors-nn3-indiranagar/",
+    "title": "Our Doctors – Narayana Nethralaya Indiranagar, Bengaluru | Eye Specialists",
+    "textLen": 2815
+  },
+  "sankara_blr_live": {
+    "url": "https://www.sankaraeye.com/hospital/bengaluru/",
+    "title": "Page not found | Sankara",
+    "textLen": 422
+  },
+  "manipal_oar_docs": {
+    "url": "https://www.manipalhospitals.com/oldairportroad/doctors/",
+    "title": "Best Doctors in Old Airport Road, Bangalore - Manipal Hospital",
+    "textLen": 4827
+  },
+  "manipal_wf_docs": {
+    "url": "https://www.manipalhospitals.com/whitefield/doctors/",
+    "title": "Best Doctors in Whitefield, Bangalore - Manipal Hospital",
+    "textLen": 4167
+  },
+  "sagar_jayanagar_live": {
+    "url": "https://www.sagarhospitals.in/jayanagar/",
+    "title": "Page not found - Sagar Hospitals",
+    "textLen": 2013
+  },
+  "stmarthas_live": {
+    "url": "https://stmarthas.in/",
+    "title": "St. Martha's Hospital, Bengaluru",
+    "textLen": 16009
+  },
+  "sssihms_live": {
+    "url": "https://whitefield.sssihms.org/",
+    "title": "Sri Sathya Sai Institute of Higher Medical Sciences — Whitefield - Sri Sathya Sai Institute of Higher Medical Sciences, Whitefield",
+    "textLen": 10091
+  },
+  "nimhans_depts": {
+    "url": "https://www.nimhans.ac.in/departments",
+    "title": "Departments | NIMHANS Bangalore",
+    "textLen": 1776
+  }
+}

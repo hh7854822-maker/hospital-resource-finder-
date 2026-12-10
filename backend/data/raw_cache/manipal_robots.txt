@@ -1,0 +1,1370 @@
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GoogleMessages
+Allow: /
+
+User-agent: *
+Disallow: /?_x_tr_
+Disallow: /404
+Disallow: /index
+Disallow: /*?filter_by
+Disallow: /*?field_specialty_details_tid
+Disallow: /*view
+Disallow: /*?*
+Disallow: /?*
+Disallow: /*?
+
+Disallow: /hi/
+Disallow: /kn/
+Disallow: /bn/
+Disallow: /te/
+Disallow: /ta/
+
+Disallow: /baner/hi/
+Disallow: /baner/kn/
+Disallow: /baner/bn/
+Disallow: /baner/te/
+Disallow: /baner/ta/
+
+Disallow: /clinics-begur/hi/
+Disallow: /clinics-begur/kn/
+Disallow: /clinics-begur/bn/
+Disallow: /clinics-begur/te/
+Disallow: /clinics-begur/ta/
+
+Disallow: /clinics-brookefield/hi/
+Disallow: /clinics-brookefield/kn/
+Disallow: /clinics-brookefield/bn/
+Disallow: /clinics-brookefield/te/
+Disallow: /clinics-brookefield/ta/
+
+Disallow: /clinics-jayanagar/hi/
+Disallow: /clinics-jayanagar/kn/
+Disallow: /clinics-jayanagar/bn/
+Disallow: /clinics-jayanagar/te/
+Disallow: /clinics-jayanagar/ta/
+
+Disallow: /delhi/hi/
+Disallow: /delhi/kn/
+Disallow: /delhi/bn/
+Disallow: /delhi/te/
+Disallow: /delhi/ta/
+
+Disallow: /doddaballapur/hi/
+Disallow: /doddaballapur/kn/
+Disallow: /doddaballapur/bn/
+Disallow: /doddaballapur/te/
+Disallow: /doddaballapur/ta/
+
+Disallow: /ghaziabad/hi/
+Disallow: /ghaziabad/kn/
+Disallow: /ghaziabad/bn/
+Disallow: /ghaziabad/te/
+Disallow: /ghaziabad/ta/
+
+Disallow: /goa/hi/
+Disallow: /goa/kn/
+Disallow: /goa/bn/
+Disallow: /goa/te/
+Disallow: /goa/ta/
+
+Disallow: /gurugram/hi/
+Disallow: /gurugram/kn/
+Disallow: /gurugram/bn/
+Disallow: /gurugram/te/
+Disallow: /gurugram/ta/
+
+Disallow: /hebbal/hi/
+Disallow: /hebbal/kn/
+Disallow: /hebbal/bn/
+Disallow: /hebbal/te/
+Disallow: /hebbal/ta/
+
+Disallow: /jaipur/hi/
+Disallow: /jaipur/kn/
+Disallow: /jaipur/bn/
+Disallow: /jaipur/te/
+Disallow: /jaipur/ta/
+
+Disallow: /jayanagar/hi/
+Disallow: /jayanagar/kn/
+Disallow: /jayanagar/bn/
+Disallow: /jayanagar/te/
+Disallow: /jayanagar/ta/
+
+Disallow: /kharadi/hi/
+Disallow: /kharadi/kn/
+Disallow: /kharadi/bn/
+Disallow: /kharadi/te/
+Disallow: /kharadi/ta/
+
+Disallow: /malleshwaram/hi/
+Disallow: /malleshwaram/kn/
+Disallow: /malleshwaram/bn/
+Disallow: /malleshwaram/te/
+Disallow: /malleshwaram/ta/
+
+Disallow: /mangalore/hi/
+Disallow: /mangalore/kn/
+Disallow: /mangalore/bn/
+Disallow: /mangalore/te/
+Disallow: /mangalore/ta/
+
+Disallow: /millersroad/hi/
+Disallow: /millersroad/kn/
+Disallow: /millersroad/bn/
+Disallow: /millersroad/te/
+Disallow: /millersroad/ta/
+
+Disallow: /mysore/hi/
+Disallow: /mysore/kn/
+Disallow: /mysore/bn/
+Disallow: /mysore/te/
+Disallow: /mysore/ta/
+
+Disallow: /oldairportroad/hi/
+Disallow: /oldairportroad/kn/
+Disallow: /oldairportroad/bn/
+Disallow: /oldairportroad/te/
+Disallow: /oldairportroad/ta/
+
+Disallow: /patiala/hi/
+Disallow: /patiala/kn/
+Disallow: /patiala/bn/
+Disallow: /patiala/te/
+Disallow: /patiala/ta/
+
+Disallow: /salem/hi/
+Disallow: /salem/kn/
+Disallow: /salem/bn/
+Disallow: /salem/te/
+Disallow: /salem/ta/
+
+Disallow: /saltlake/hi/
+Disallow: /saltlake/kn/
+Disallow: /saltlake/bn/
+Disallow: /saltlake/te/
+Disallow: /saltlake/ta/
+
+Disallow: /sarjapurroad/hi/
+Disallow: /sarjapurroad/kn/
+Disallow: /sarjapurroad/bn/
+Disallow: /sarjapurroad/te/
+Disallow: /sarjapurroad/ta/
+
+Disallow: /varthurroad/hi/
+Disallow: /varthurroad/kn/
+Disallow: /varthurroad/bn/
+Disallow: /varthurroad/te/
+Disallow: /varthurroad/ta/
+
+Disallow: /vijayawada/hi/
+Disallow: /vijayawada/kn/
+Disallow: /vijayawada/bn/
+Disallow: /vijayawada/te/
+Disallow: /vijayawada/ta/
+
+Disallow: /whitefield/hi/
+Disallow: /whitefield/kn/
+Disallow: /whitefield/bn/
+Disallow: /whitefield/te/
+Disallow: /whitefield/ta/
+
+Disallow: /yeshwanthpur/hi/
+Disallow: /yeshwanthpur/kn/
+Disallow: /yeshwanthpur/bn/
+Disallow: /yeshwanthpur/te/
+Disallow: /yeshwanthpur/ta/
+
+
+
+Disallow: /test.manipalhospitals.com/
+
+Disallow: /kharadi/index/doctor_profile_date_slots
+
+Disallow: /ajax/pass_speciality_id/
+
+Disallow: /baner/ajax/pass_speciality_id/
+
+Disallow: /clinics-budigere/index/doctor_profile_date_slots
+
+Disallow: /varthurroad/index/doctor_profile_date_slots_prime
+
+Disallow: /varthurroad/index/doctor_profile_date_slots
+
+Disallow: /clinics-brookefield/index/doctor_profile_date_slots
+
+Disallow: /clinics-brookefield/index/doctor_profile_date_slots_prime
+
+Disallow: /sarjapurroad/index/doctor_profile_date_slots_vc
+
+Disallow: /millersroad/index/doctor_profile_date_slots_vc
+
+Disallow: /varthurroad/index/doctor_profile_date_slots_vc
+
+Disallow: /whitefield/index/doctor_profile_date_slots_vc
+
+Disallow: /sarjapurroad/index/doctor_profile_date_slots
+
+Disallow: /whitefield/index/doctor_profile_date_slots
+
+Disallow: /delhi/index/doctor_profile_date_slots
+
+Disallow: /malleshwaram/index/doctor_profile_date_slots_prime
+
+Disallow: /malleshwaram/index/doctor_profile_date_slots
+
+Disallow: /salem/index/doctor_profile_date_slots
+
+Disallow: /gurugram/index/doctor_profile_date_slots
+
+Disallow: /clinics-sarjapur/index/doctor_profile_date_slots
+
+Disallow: /varthurroad/index/get_next_date_slots_hv
+
+Disallow: /varthurroad/index/get_next_date_slots_prime
+
+Disallow: /saltlake/index/doctor_profile_date_slots_prime
+
+Disallow: /oldairportroad/index/doctor_profile_date_slots
+
+Disallow: /whitefield/index/doctor_profile_date_slots_prime
+
+Disallow: /saltlake/index/doctor_profile_date_slots
+
+Disallow: /uploads/MHJPL_Form-MGT-7%20-%202021-22.pdf
+Disallow: /uploads/MHEPL_Form MGT-7_March 31, 2023-signed-PDF.pdf
+Disallow: /uploads/MHBPL_Form MGT-7_2022-23_F64418395_Signed-PDF.pdf
+Disallow: /uploads/MHPL_Form_MGT-7_March 31, 2023-signed- PDF.pdf
+Disallow: /uploads/MHDPL_Form-MGT-7 - 2022-23.pdf
+Disallow: /uploads/MHJPL_Form-MGT-7 - 2022-23.pdf
+Disallow: /uploads/MHBPL_Form-MGT-7 - 2021-22.pdf
+Disallow: /uploads/MHDPL_Form-MGT-7 - 2021-22.pdf
+Disallow: /uploads/MHJPL_Form-MGT-7 - 2021-22.pdf
+Disallow: /uploads/MHPL_Form-MGT-7 - 2021-22.pdf
+Disallow: /uploads/MHBPL_Form-MGT-7 - 2020-21.pdf
+Disallow: /uploads/MHDPL_Form-MGT-7 - 2020-21.pdf
+Disallow: /uploads/MHJPL_Form-MGT-7 - 2020-21.pdf
+Disallow: /uploads/MHPL_Form-MGT-7 - 2020-21.pdf
+Disallow: /uploads/MHEPL-Annual-Return-2020-21.pdf
+Disallow: /uploads/MHBPL-Form-MGT-7 - 2019-20.pdf
+Disallow: /uploads/MHDPL_Form-MGT-7 - 2019-20.pdf
+Disallow: /uploads/MHJPL_Form-MGT-7 - 2019-20.pdf
+Disallow: /uploads/MHEPL-Annual-Return-2019-20.pdf
+
+
+
+Disallow: */index/doctor_profile_date_slots$
+
+Disallow: */search/$
+
+Disallow: /bhubaneswar/hi/
+Disallow: /bhubaneswar/kn/
+Disallow: /bhubaneswar/bn/
+Disallow: /bhubaneswar/te/
+Disallow: /bhubaneswar/ta/
+
+
+Disallow: /mukundapur/hi/
+Disallow: /mukundapur/kn/
+Disallow: /mukundapur/bn/
+Disallow: /mukundapur/te/
+Disallow: /mukundapur/ta/
+
+
+Disallow: /dhakuria/hi/
+Disallow: /dhakuria/kn/
+Disallow: /dhakuria/bn/
+Disallow: /dhakuria/te/
+Disallow: /dhakuria/ta/
+
+
+Disallow: /broadway/hi/
+Disallow: /broadway/kn/
+Disallow: /broadway/bn/
+Disallow: /broadway/te/
+Disallow: /broadway/ta/
+
+
+
+
+Disallow: /bhubaneswar/index/doctor_profile_date_slots
+Disallow: /mukundapur/index/doctor_profile_date_slots
+Disallow: /dhakuria/index/doctor_profile_date_slots
+Disallow: /broadway/index/doctor_profile_date_slots
+
+
+Disallow: /bhubaneswar/index/doctor_profile_date_slots_prime
+Disallow: /mukundapur/index/doctor_profile_date_slots_prime
+Disallow: /dhakuria/index/doctor_profile_date_slots_prime
+Disallow: /broadway/index/doctor_profile_date_slots_prime
+
+
+Disallow: /bhubaneswar/index/doctor_profile_date_slots_vc
+Disallow: /mukundapur/index/doctor_profile_date_slots_vc
+Disallow: /dhakuria/index/doctor_profile_date_slots_vc
+Disallow: /broadway/index/doctor_profile_date_slots_vc
+
+
+Disallow: /bhubaneswar/index/get_next_date_slots_hv
+Disallow: /mukundapur/index/get_next_date_slots_hv
+Disallow: /dhakuria/index/get_next_date_slots_hv
+Disallow: /broadway/index/get_next_date_slots_hv
+
+
+Disallow: /bhubaneswar/index/get_next_date_slots_prime
+Disallow: /mukundapur/index/get_next_date_slots_prime
+Disallow: /dhakuria/index/get_next_date_slots_prime
+Disallow: /broadway/index/get_next_date_slots_prime
+
+Disallow: /clinics-begur/thank-you/
+Disallow: /clinics-begur/contact-us/thank-you/
+Disallow: /clinics-begur/careers/thank-you/
+Disallow: /clinics-begur/write-to-coo/thank-you/
+Disallow: /clinics-begur/events/thank-you/
+Disallow: /clinics-begur/home-health-care-services/thank-you/
+Disallow: /clinics-begur/thank-you-call/
+
+Disallow: /clinics-brookefield/thank-you/
+Disallow: /clinics-brookefield/contact-us/thank-you/
+Disallow: /clinics-brookefield/careers/thank-you/
+Disallow: /clinics-brookefield/write-to-coo/thank-you/
+Disallow: /clinics-brookefield/events/thank-you/
+Disallow: /clinics-brookefield/home-health-care-services/thank-you/
+Disallow: /clinics-brookefield/thank-you-call/
+
+Disallow: /clinics-sarjapur/thank-you/
+Disallow: /clinics-sarjapur/contact-us/thank-you/
+Disallow: /clinics-sarjapur/careers/thank-you/
+Disallow: /clinics-sarjapur/write-to-coo/thank-you/
+Disallow: /clinics-sarjapur/events/thank-you/
+Disallow: /clinics-sarjapur/home-health-care-services/thank-you/
+Disallow: /clinics-sarjapur/thank-you-call/
+
+Disallow: /clinics-budigere/thank-you/
+Disallow: /clinics-budigere/contact-us/thank-you/
+Disallow: /clinics-budigere/careers/thank-you/
+Disallow: /clinics-budigere/write-to-coo/thank-you/
+Disallow: /clinics-budigere/events/thank-you/
+Disallow: /clinics-budigere/home-health-care-services/thank-you/
+Disallow: /clinics-budigere/thank-you-call/
+
+Disallow: /clinics-jayanagar/thank-you/
+Disallow: /clinics-jayanagar/contact-us/thank-you/
+Disallow: /clinics-jayanagar/careers/thank-you/
+Disallow: /clinics-jayanagar/write-to-coo/thank-you/
+Disallow: /clinics-jayanagar/events/thank-you/
+Disallow: /clinics-jayanagar/home-health-care-services/thank-you/
+Disallow: /clinics-jayanagar/thank-you-call/
+
+Disallow: /delhi/thank-you/
+Disallow: /delhi/contact-us/thank-you/
+Disallow: /delhi/careers/thank-you/
+Disallow: /delhi/write-to-coo/thank-you/
+Disallow: /delhi/events/thank-you/
+Disallow: /delhi/home-health-care-services/thank-you/
+Disallow: /delhi/thank-you-call/
+
+Disallow: /broadway/thank-you/
+Disallow: /broadway/contact-us/thank-you/
+Disallow: /broadway/careers/thank-you/
+Disallow: /broadway/write-to-coo/thank-you/
+Disallow: /broadway/events/thank-you/
+Disallow: /broadway/home-health-care-services/thank-you/
+Disallow: /broadway/thank-you-call/
+
+Disallow: /doddaballapur/thank-you/
+Disallow: /doddaballapur/contact-us/thank-you/
+Disallow: /doddaballapur/careers/thank-you/
+Disallow: /doddaballapur/write-to-coo/thank-you/
+Disallow: /doddaballapur/events/thank-you/
+Disallow: /doddaballapur/home-health-care-services/thank-you/
+Disallow: /doddaballapur/thank-you-call/
+
+Disallow: /dhakuria/thank-you/
+Disallow: /dhakuria/contact-us/thank-you/
+Disallow: /dhakuria/careers/thank-you/
+Disallow: /dhakuria/write-to-coo/thank-you/
+Disallow: /dhakuria/events/thank-you/
+Disallow: /dhakuria/home-health-care-services/thank-you/
+Disallow: /dhakuria/thank-you-call/
+
+Disallow: /ghaziabad/thank-you/
+Disallow: /ghaziabad/contact-us/thank-you/
+Disallow: /ghaziabad/careers/thank-you/
+Disallow: /ghaziabad/write-to-coo/thank-you/
+Disallow: /ghaziabad/events/thank-you/
+Disallow: /ghaziabad/home-health-care-services/thank-you/
+Disallow: /ghaziabad/thank-you-call/
+
+Disallow: /goa/thank-you/
+Disallow: /goa/contact-us/thank-you/
+Disallow: /goa/careers/thank-you/
+Disallow: /goa/write-to-coo/thank-you/
+Disallow: /goa/events/thank-you/
+Disallow: /goa/thank-you-call/
+
+Disallow: /gurugram/thank-you/
+Disallow: /gurugram/contact-us/thank-you/
+Disallow: /gurugram/careers/thank-you/
+Disallow: /gurugram/write-to-coo/thank-you/
+Disallow: /gurugram/events/thank-you/
+Disallow: /gurugram/home-health-care-services/thank-you/
+Disallow: /gurugram/thank-you-call/
+
+Disallow: /hebbal/thank-you/
+Disallow: /hebbal/contact-us/thank-you/
+Disallow: /hebbal/careers/thank-you/
+Disallow: /hebbal/write-to-coo/thank-you/
+Disallow: /hebbal/events/thank-you/
+Disallow: /hebbal/home-health-care-services/thank-you/
+Disallow: /hebbal/thank-you-call/
+
+Disallow: /jaipur/thank-you/
+Disallow: /jaipur/contact-us/thank-you/
+Disallow: /jaipur/careers/thank-you/
+Disallow: /jaipur/write-to-coo/thank-you/
+Disallow: /jaipur/events/thank-you/
+Disallow: /jaipur/home-health-care-services/thank-you/
+Disallow: /jaipur/thank-you-call/
+
+Disallow: /jayanagar/thank-you/
+Disallow: /jayanagar/contact-us/thank-you/
+Disallow: /jayanagar/careers/thank-you/
+Disallow: /jayanagar/write-to-coo/thank-you/
+Disallow: /jayanagar/events/thank-you/
+Disallow: /jayanagar/home-health-care-services/thank-you/
+Disallow: /jayanagar/thank-you-call/
+
+Disallow: /kharadi/thank-you/
+Disallow: /kharadi/contact-us/thank-you/
+Disallow: /kharadi/careers/thank-you/
+Disallow: /kharadi/write-to-coo/thank-you/
+Disallow: /kharadi/events/thank-you/
+Disallow: /kharadi/home-health-care-services/thank-you/
+Disallow: /kharadi/thank-you-call/
+
+Disallow: /malleshwaram/thank-you/
+Disallow: /malleshwaram/contact-us/thank-you/
+Disallow: /malleshwaram/careers/thank-you/
+Disallow: /malleshwaram/write-to-coo/thank-you/
+Disallow: /malleshwaram/events/thank-you/
+Disallow: /malleshwaram/home-health-care-services/thank-you/
+Disallow: /malleshwaram/thank-you-call/
+
+Disallow: /mangalore/thank-you/
+Disallow: /mangalore/contact-us/thank-you/
+Disallow: /mangalore/careers/thank-you/
+Disallow: /mangalore/write-to-coo/thank-you/
+Disallow: /mangalore/events/thank-you/
+Disallow: /mangalore/home-health-care-services/thank-you/
+Disallow: /mangalore/advanced-3d-designing-and-printing-laboratory/thank-you/
+Disallow: /mangalore/thank-you-call/
+
+Disallow: /millersroad/thank-you/
+Disallow: /millersroad/contact-us/thank-you/
+Disallow: /millersroad/careers/thank-you/
+Disallow: /millersroad/write-to-coo/thank-you/
+Disallow: /millersroad/events/thank-you/
+Disallow: /millersroad/home-health-care-services/thank-you/
+Disallow: /millersroad/thank-you-call/
+
+Disallow: /mukundapur/thank-you/
+Disallow: /mukundapur/contact-us/thank-you/
+Disallow: /mukundapur/careers/thank-you/
+Disallow: /mukundapur/write-to-coo/thank-you/
+Disallow: /mukundapur/events/thank-you/
+Disallow: /mukundapur/home-health-care-services/thank-you/
+Disallow: /mukundapur/thank-you-call/
+
+Disallow: /mysore/thank-you/
+Disallow: /mysore/contact-us/thank-you/
+Disallow: /mysore/careers/thank-you/
+Disallow: /mysore/write-to-coo/thank-you/
+Disallow: /mysore/events/thank-you/
+Disallow: /mysore/home-health-care-services/thank-you/
+Disallow: /mysore/thank-you-call/
+
+Disallow: /oldairportroad/thank-you/
+Disallow: /oldairportroad/contact-us/thank-you/
+Disallow: /oldairportroad/careers/thank-you/
+Disallow: /oldairportroad/write-to-coo/thank-you/
+Disallow: /oldairportroad/events/thank-you/
+Disallow: /oldairportroad/home-health-care-services/thank-you/
+Disallow: /oldairportroad/thank-you-call/
+
+Disallow: /patiala/thank-you/
+Disallow: /patiala/contact-us/thank-you/
+Disallow: /patiala/careers/thank-you/
+Disallow: /patiala/write-to-coo/thank-you/
+Disallow: /patiala/events/thank-you/
+Disallow: /patiala/home-health-care-services/thank-you/
+Disallow: /patiala/thank-you-call/
+
+Disallow: /salem/thank-you/
+Disallow: /salem/contact-us/thank-you/
+Disallow: /salem/careers/thank-you/
+Disallow: /salem/write-to-coo/thank-you/
+Disallow: /salem/events/thank-you/
+Disallow: /salem/home-health-care-services/thank-you/
+Disallow: /salem/thank-you-call/
+
+Disallow: /saltlake/thank-you/
+Disallow: /saltlake/contact-us/thank-you/
+Disallow: /saltlake/careers/thank-you/
+Disallow: /saltlake/write-to-coo/thank-you/
+Disallow: /saltlake/events/thank-you/
+Disallow: /saltlake/home-health-care-services/thank-you/
+Disallow: /saltlake/thank-you-call/
+
+Disallow: /sarjapurroad/thank-you/
+Disallow: /sarjapurroad/contact-us/thank-you/
+Disallow: /sarjapurroad/careers/thank-you/
+Disallow: /sarjapurroad/write-to-coo/thank-you/
+Disallow: /sarjapurroad/events/thank-you/
+Disallow: /sarjapurroad/home-health-care-services/thank-you/
+Disallow: /sarjapurroad/thank-you-call/
+
+Disallow: /varthurroad/thank-you/
+Disallow: /varthurroad/contact-us/thank-you/
+Disallow: /varthurroad/careers/thank-you/
+Disallow: /varthurroad/write-to-coo/thank-you/
+Disallow: /varthurroad/events/thank-you/
+Disallow: /varthurroad/home-health-care-services/thank-you/
+Disallow: /varthurroad/thank-you-call/
+
+Disallow: /vijayawada/thank-you/
+Disallow: /vijayawada/contact-us/thank-you/
+Disallow: /vijayawada/careers/thank-you/
+Disallow: /vijayawada/write-to-coo/thank-you/
+Disallow: /vijayawada/events/thank-you/
+Disallow: /vijayawada/home-health-care-services/thank-you/
+Disallow: /vijayawada/thank-you-call/
+
+Disallow: /whitefield/thank-you/
+Disallow: /whitefield/contact-us/thank-you/
+Disallow: /whitefield/careers/thank-you/
+Disallow: /whitefield/write-to-coo/thank-you/
+Disallow: /whitefield/events/thank-you/
+Disallow: /whitefield/home-health-care-services/thank-you/
+Disallow: /whitefield/thank-you-call/
+
+Disallow: /yeshwanthpur/thank-you/
+Disallow: /yeshwanthpur/contact-us/thank-you/
+Disallow: /yeshwanthpur/careers/thank-you/
+Disallow: /yeshwanthpur/write-to-coo/thank-you/
+Disallow: /yeshwanthpur/events/thank-you/
+Disallow: /yeshwanthpur/home-health-care-services/thank-you/
+Disallow: /yeshwanthpur/thank-you-call/
+
+
+Disallow: /bhubaneswar/thank-you/
+Disallow: /bhubaneswar/contact-us/thank-you/
+Disallow: /bhubaneswar/careers/thank-you/
+Disallow: /bhubaneswar/write-to-coo/thank-you/
+Disallow: /bhubaneswar/events/thank-you/
+Disallow: /bhubaneswar/home-health-care-services/thank-you/
+Disallow: /bhubaneswar/emergency-health-card/thank-you/
+Disallow: /bhubaneswar/thank-you-call/
+
+Disallow: /baner/thank-you/
+Disallow: /baner/contact-us/thank-you/
+Disallow: /baner/careers/thank-you/
+Disallow: /baner/write-to-coo/thank-you/
+Disallow: /baner/events/thank-you/
+Disallow: /baner/home-health-care-services/thank-you/
+Disallow: /baner/thank-you-call/
+
+
+Disallow: /thank-you/
+Disallow: /contact-us/thank-you/
+Disallow: /careers/thank-you/
+Disallow: /write-to-coo/thank-you/
+Disallow: /events/thank-you/
+Disallow: /home-health-care-services/thank-you/
+Disallow: /thank-you-call/
+Disallow: /symptoms-thank-you/
+Disallow: /thank-you-guardians/
+Disallow: /mitra-health-care-services/thank-you/
+Disallow: /thank-you-call/
+Disallow: /hyundai-registration/thank-you/
+Disallow: /organ_donation/thank-you/
+Disallow: /podcast-contact-thank-you/
+Disallow: /organ_donation/thank-you/
+Disallow: /self-registration/thank-you-login/
+Disallow: /oldairportroad/doctor-profile/
+Disallow: /whitefield/doctor-profile/
+Disallow: /clinics-brookefield/doctor-profile/
+Disallow: /jayanagar/doctor-profile/
+Disallow: /clinics-jayanagar/doctor-profile/
+Disallow: /malleshwaram/doctor-profile/
+Disallow: /yeshwanthpur/doctor-profile/
+Disallow: /hebbal/doctor-profile/
+Disallow: /sarjapurroad/doctor-profile/
+Disallow: /varthurroad/doctor-profile/
+Disallow: /doddaballapur/doctor-profile/
+Disallow: /millersroad/doctor-profile/
+Disallow: /mysore/doctor-profile/
+Disallow: /mangalore/doctor-profile/
+Disallow: /delhi/doctor-profile/
+Disallow: /gurugram/doctor-profile/
+Disallow: /ghaziabad/doctor-profile/
+Disallow: /patiala/doctor-profile/
+Disallow: /jaipur/doctor-profile/
+Disallow: /goa/doctor-profile/
+Disallow: /vijayawada/doctor-profile/
+Disallow: /salem/doctor-profile/
+Disallow: /kharadi/doctor-profile/
+Disallow: /saltlake/doctor-profile/
+Disallow: /baner/doctor-profile/
+Disallow: /clinics-begur/doctor-profile/
+Disallow: /clinics-sarjapur/doctor-profile/
+Disallow: /dhakuria/doctor-profile/
+Disallow: /mukundapur/doctor-profile/
+Disallow: /broadway/doctor-profile/
+Disallow: /bhubaneswar/doctor-profile/
+Disallow: /clinics-budigere/doctor-profile/
+
+Disallow: /self-registration/kn/ 
+Disallow: /self-registration/hi/ 
+Disallow: /self-registration/pa/ 
+Disallow: /self-registration/bn/ 
+Disallow: /self-registration/ta/ 
+Disallow: /self-registration/te/ 
+Disallow: /self-registration/or/
+
+Disallow: /mysore/medical-establishment/		
+Disallow: /doddaballapur/medical-establishment/		
+Disallow: /clinics-brookefield/medical-establishment/		
+Disallow: /clinics-budigere/medical-establishment/		
+Disallow: /jayanagar/medical-establishment/		
+Disallow: /malleshwaram/medical-establishment/		
+Disallow: /varthurroad/medical-establishment/		
+Disallow: /millersroad/medical-establishment/		
+Disallow: /clinics-begur/medical-establishment/		
+Disallow: /clinics-jayanagar/medical-establishment/		
+Disallow: /clinics-sarjapur/medical-establishment/		
+Disallow: /oldairportroad/medical-establishment/		
+Disallow: /whitefield/medical-establishment/		
+Disallow: /yeshwanthpur/medical-establishment/		
+Disallow: /hebbal/medical-establishment/		
+Disallow: /sarjapurroad/medical-establishment/		
+Disallow: /mangalore/medical-establishment/		
+Disallow: /mysore/bio-medical-report/		
+Disallow: /kharadi/bio-medical-report/		
+Disallow: /baner/bio-medical-report/		
+Disallow: /doddaballapur/bio-medical-report/		
+Disallow: /delhi/bio-medical-report/		
+Disallow: /jaipur/bio-medical-report/		
+Disallow: /ghaziabad/bio-medical-report/		
+Disallow: /gurugram/bio-medical-report/		
+Disallow: /patiala/bio-medical-report/		
+Disallow: /bhubaneswar/bio-medical-report/		
+Disallow: /jayanagar/bio-medical-report/		
+Disallow: /malleshwaram/bio-medical-report/		
+Disallow: /varthurroad/bio-medical-report/		
+Disallow: /millersroad/bio-medical-report/		
+Disallow: /mukundapur/bio-medical-report/		
+Disallow: /oldairportroad/bio-medical-report/		
+Disallow: /whitefield/bio-medical-report/		
+Disallow: /yeshwanthpur/bio-medical-report/		
+Disallow: /hebbal/bio-medical-report/		
+Disallow: /sarjapurroad/bio-medical-report/		
+Disallow: /dhakuria/bio-medical-report/		
+Disallow: /mangalore/bio-medical-report/		
+Disallow: /saltlake/bio-medical-report/		
+Disallow: /goa/bio-medical-report/		
+Disallow: /vijayawada/bio-medical-report/		
+Disallow: /broadway/bio-medical-report/		
+Disallow: /salem/bio-medical-report/		
+Disallow: /mysore/transplants/		
+Disallow: /kharadi/transplants/		
+Disallow: /doddaballapur/transplants/		
+Disallow: /delhi/transplants/		
+Disallow: /jaipur/transplants/		
+Disallow: /ghaziabad/transplants/		
+Disallow: /gurugram/transplants/		
+Disallow: /patiala/transplants/		
+Disallow: /bhubaneswar/transplants/		
+Disallow: /varthurroad/transplants/		
+Disallow: /millersroad/transplants/		
+Disallow: /mukundapur/transplants/		
+Disallow: /oldairportroad/transplants/		
+Disallow: /whitefield/transplants/		
+Disallow: /yeshwanthpur/transplants/		
+Disallow: /hebbal/transplants/		
+Disallow: /sarjapurroad/transplants/		
+Disallow: /dhakuria/transplants/		
+Disallow: /mangalore/transplants/		
+Disallow: /saltlake/transplants/		
+Disallow: /vijayawada/transplants/		
+Disallow: /broadway/transplants		
+Disallow: /salem/transplants/
+
+Disallow: /uploads/bmw/
+Disallow: /uploads/medicalestablishment/
+Disallow: /uploads/pdf/*
+Disallow: /*.pdf$
+Disallow: /doctor-profile/*/*
+
+
+
+Disallow: /oldairportroad/index/getval_designation_details/
+Disallow: /whitefield/index/getval_designation_details/
+Disallow: /clinics-brookefield/index/getval_designation_details/
+Disallow: /jayanagar/index/getval_designation_details/
+Disallow: /clinics-jayanagar/index/getval_designation_details/
+Disallow: /malleshwaram/index/getval_designation_details/
+Disallow: /yeshwanthpur/index/getval_designation_details/
+Disallow: /hebbal/index/getval_designation_details/
+Disallow: /sarjapurroad/index/getval_designation_details/
+Disallow: /varthurroad/index/getval_designation_details/
+Disallow: /doddaballapur/index/getval_designation_details/
+Disallow: /millersroad/index/getval_designation_details/
+Disallow: /mysore/index/getval_designation_details/
+Disallow: /mangalore/index/getval_designation_details/
+Disallow: /delhi/index/getval_designation_details/
+Disallow: /gurugram/index/getval_designation_details/
+Disallow: /ghaziabad/index/getval_designation_details/
+Disallow: /patiala/index/getval_designation_details/
+Disallow: /jaipur/index/getval_designation_details/
+Disallow: /goa/index/getval_designation_details/
+Disallow: /vijayawada/index/getval_designation_details/
+Disallow: /salem/index/getval_designation_details/
+Disallow: /kharadi/index/getval_designation_details/
+Disallow: /saltlake/index/getval_designation_details/
+Disallow: /baner/index/getval_designation_details/
+Disallow: /clinics-begur/index/getval_designation_details/
+Disallow: /clinics-sarjapur/index/getval_designation_details/
+Disallow: /dhakuria/index/getval_designation_details/
+Disallow: /mukundapur/index/getval_designation_details/
+Disallow: /broadway/index/getval_designation_details/
+Disallow: /bhubaneswar/index/getval_designation_details/
+Disallow: /clinics-budigere/index/getval_designation_details/
+Disallow: /clinics-indiranagar/index/getval_designation_details/
+Disallow: /indira-clinic/index/getval_designation_details/
+Disallow: /kanakapuraroad/index/getval_designation_details/
+Disallow: /oldairportroad/index/add_deptr_session/
+Disallow: /whitefield/index/add_deptr_session/
+Disallow: /clinics-brookefield/index/add_deptr_session/
+Disallow: /jayanagar/index/add_deptr_session/
+Disallow: /clinics-jayanagar/index/add_deptr_session/
+Disallow: /malleshwaram/index/add_deptr_session/
+Disallow: /yeshwanthpur/index/add_deptr_session/
+Disallow: /hebbal/index/add_deptr_session/
+Disallow: /sarjapurroad/index/add_deptr_session/
+Disallow: /varthurroad/index/add_deptr_session/
+Disallow: /doddaballapur/index/add_deptr_session/
+Disallow: /millersroad/index/add_deptr_session/
+Disallow: /mysore/index/add_deptr_session/
+Disallow: /mangalore/index/add_deptr_session/
+Disallow: /delhi/index/add_deptr_session/
+Disallow: /gurugram/index/add_deptr_session/
+Disallow: /ghaziabad/index/add_deptr_session/
+Disallow: /patiala/index/add_deptr_session/
+Disallow: /jaipur/index/add_deptr_session/
+Disallow: /goa/index/add_deptr_session/
+Disallow: /vijayawada/index/add_deptr_session/
+Disallow: /salem/index/add_deptr_session/
+Disallow: /kharadi/index/add_deptr_session/
+Disallow: /saltlake/index/add_deptr_session/
+Disallow: /baner/index/add_deptr_session/
+Disallow: /clinics-begur/index/add_deptr_session/
+Disallow: /clinics-sarjapur/index/add_deptr_session/
+Disallow: /dhakuria/index/add_deptr_session/
+Disallow: /mukundapur/index/add_deptr_session/
+Disallow: /broadway/index/add_deptr_session/
+Disallow: /bhubaneswar/index/add_deptr_session/
+Disallow: /clinics-budigere/index/add_deptr_session/
+Disallow: /clinics-indiranagar/index/add_deptr_session/
+Disallow: /indira-clinic/index/add_deptr_session/
+Disallow: /kanakapuraroad/index/add_deptr_session/
+Disallow: /oldairportroad/index/get_next_date_slots_vc
+Disallow: /whitefield/index/get_next_date_slots_vc
+Disallow: /clinics-brookefield/index/get_next_date_slots_vc
+Disallow: /jayanagar/index/get_next_date_slots_vc
+Disallow: /clinics-jayanagar/index/get_next_date_slots_vc
+Disallow: /malleshwaram/index/get_next_date_slots_vc
+Disallow: /yeshwanthpur/index/get_next_date_slots_vc
+Disallow: /hebbal/index/get_next_date_slots_vc
+Disallow: /sarjapurroad/index/get_next_date_slots_vc
+Disallow: /varthurroad/index/get_next_date_slots_vc
+Disallow: /doddaballapur/index/get_next_date_slots_vc
+Disallow: /millersroad/index/get_next_date_slots_vc
+Disallow: /mysore/index/get_next_date_slots_vc
+Disallow: /mangalore/index/get_next_date_slots_vc
+Disallow: /delhi/index/get_next_date_slots_vc
+Disallow: /gurugram/index/get_next_date_slots_vc
+Disallow: /ghaziabad/index/get_next_date_slots_vc
+Disallow: /patiala/index/get_next_date_slots_vc
+Disallow: /jaipur/index/get_next_date_slots_vc
+Disallow: /goa/index/get_next_date_slots_vc
+Disallow: /vijayawada/index/get_next_date_slots_vc
+Disallow: /salem/index/get_next_date_slots_vc
+Disallow: /kharadi/index/get_next_date_slots_vc
+Disallow: /saltlake/index/get_next_date_slots_vc
+Disallow: /baner/index/get_next_date_slots_vc
+Disallow: /clinics-begur/index/get_next_date_slots_vc
+Disallow: /clinics-sarjapur/index/get_next_date_slots_vc
+Disallow: /dhakuria/index/get_next_date_slots_vc
+Disallow: /mukundapur/index/get_next_date_slots_vc
+Disallow: /broadway/index/get_next_date_slots_vc
+Disallow: /bhubaneswar/index/get_next_date_slots_vc
+Disallow: /clinics-budigere/index/get_next_date_slots_vc
+Disallow: /clinics-indiranagar/index/get_next_date_slots_vc
+Disallow: /indira-clinic/index/get_next_date_slots_vc
+Disallow: /kanakapuraroad/index/get_next_date_slots_vc
+Disallow: /sarjapurroad/index/get_next_date_slots_hv
+Disallow: /varthurroad/index/get_next_date_slots_hv
+Disallow: /doddaballapur/index/get_next_date_slots_hv
+Disallow: /millersroad/index/get_next_date_slots_hv
+Disallow: /mysore/index/get_next_date_slots_hv
+Disallow: /mangalore/index/get_next_date_slots_hv
+Disallow: /delhi/index/get_next_date_slots_hv
+Disallow: /gurugram/index/get_next_date_slots_hv
+Disallow: /ghaziabad/index/get_next_date_slots_hv
+Disallow: /patiala/index/get_next_date_slots_hv
+Disallow: /jaipur/index/get_next_date_slots_hv
+Disallow: /goa/index/get_next_date_slots_hv
+Disallow: /vijayawada/index/get_next_date_slots_hv
+Disallow: /salem/index/get_next_date_slots_hv
+Disallow: /kharadi/index/get_next_date_slots_hv
+Disallow: /saltlake/index/get_next_date_slots_hv
+Disallow: /baner/index/get_next_date_slots_hv
+Disallow: /clinics-begur/index/get_next_date_slots_hv
+Disallow: /clinics-sarjapur/index/get_next_date_slots_hv
+Disallow: /dhakuria/index/get_next_date_slots_hv
+Disallow: /mukundapur/index/get_next_date_slots_hv
+Disallow: /broadway/index/get_next_date_slots_hv
+Disallow: /bhubaneswar/index/get_next_date_slots_hv
+Disallow: /clinics-budigere/index/get_next_date_slots_hv
+Disallow: /clinics-indiranagar/index/get_next_date_slots_hv
+Disallow: /indira-clinic/index/get_next_date_slots_hv
+Disallow: /kanakapuraroad/index/get_next_date_slots_hv
+Disallow: /oldairportroad/index/get_next_date_slots_hv
+Disallow: /whitefield/index/get_next_date_slots_hv
+Disallow: /clinics-brookefield/index/get_next_date_slots_hv
+Disallow: /jayanagar/index/get_next_date_slots_hv
+Disallow: /clinics-jayanagar/index/get_next_date_slots_hv
+Disallow: /malleshwaram/index/get_next_date_slots_hv
+Disallow: /yeshwanthpur/index/get_next_date_slots_hv
+Disallow: /hebbal/index/get_next_date_slots_hv
+Disallow: /em-bypass/hi/
+Disallow: /em-bypass/kn/
+Disallow: /em-bypass/bn/
+Disallow: /em-bypass/te/
+Disallow: /em-bypass/ta/
+Disallow: /em-bypass/index/doctor_profile_date_slots_prime
+Disallow: /em-bypass/index/doctor_profile_date_slots
+Disallow: /em-bypass/thank-you/
+Disallow: /em-bypass/contact-us/thank-you/
+Disallow: /em-bypass/careers/thank-you/
+Disallow: /em-bypass/write-to-coo/thank-you/
+Disallow: /em-bypass/events/thank-you/
+Disallow: /em-bypass/home-health-care-services/thank-you/
+Disallow: /em-bypass/thank-you-call/
+Disallow: /em-bypass/doctor-profile/
+Disallow: /em-bypass/bio-medical-report/    
+Disallow: /em-bypass/transplants/
+Disallow: /em-bypass/index/getval_designation_details/
+Disallow: /em-bypass/index/add_deptr_session/
+Disallow: /em-bypass/index/get_next_date_slots_vc
+Disallow: /em-bypass/index/get_next_date_slots_hv
+Disallow: /siliguri/hi/
+Disallow: /siliguri/kn/
+Disallow: /siliguri/bn/
+Disallow: /siliguri/te/
+Disallow: /siliguri/ta/
+Disallow: /siliguri/index/doctor_profile_date_slots_prime
+Disallow: /siliguri/index/doctor_profile_date_slots
+Disallow: /siliguri/thank-you/
+Disallow: /siliguri/contact-us/thank-you/
+Disallow: /siliguri/careers/thank-you/
+Disallow: /siliguri/write-to-coo/thank-you/
+Disallow: /siliguri/events/thank-you/
+Disallow: /siliguri/home-health-care-services/thank-you/
+Disallow: /siliguri/thank-you-call/
+Disallow: /siliguri/doctor-profile/
+Disallow: /siliguri/bio-medical-report/ 
+Disallow: /siliguri/transplants/
+Disallow: /siliguri/index/getval_designation_details/
+Disallow: /siliguri/index/add_deptr_session/
+Disallow: /siliguri/index/get_next_date_slots_vc
+Disallow: /siliguri/index/get_next_date_slots_hv
+Disallow: /rangapani/hi/
+Disallow: /rangapani/kn/
+Disallow: /rangapani/bn/
+Disallow: /rangapani/te/
+Disallow: /rangapani/ta/
+Disallow: /rangapani/index/doctor_profile_date_slots_prime
+Disallow: /rangapani/index/doctor_profile_date_slots
+Disallow: /rangapani/thank-you/
+Disallow: /rangapani/contact-us/thank-you/
+Disallow: /rangapani/careers/thank-you/
+Disallow: /rangapani/write-to-coo/thank-you/
+Disallow: /rangapani/events/thank-you/
+Disallow: /rangapani/home-health-care-services/thank-you/
+Disallow: /rangapani/thank-you-call/
+Disallow: /rangapani/doctor-profile/
+Disallow: /rangapani/bio-medical-report/    
+Disallow: /rangapani/transplants/
+Disallow: /rangapani/index/getval_designation_details/
+Disallow: /rangapani/index/add_deptr_session/
+Disallow: /rangapani/index/get_next_date_slots_vc
+Disallow: /rangapani/index/get_next_date_slots_hv
+Disallow: /ranchi/hi/
+Disallow: /ranchi/kn/
+Disallow: /ranchi/bn/
+Disallow: /ranchi/te/
+Disallow: /ranchi/ta/
+Disallow: /ranchi/index/doctor_profile_date_slots_prime
+Disallow: /ranchi/index/doctor_profile_date_slots
+Disallow: /ranchi/thank-you/
+Disallow: /ranchi/contact-us/thank-you/
+Disallow: /ranchi/careers/thank-you/
+Disallow: /ranchi/write-to-coo/thank-you/
+Disallow: /ranchi/events/thank-you/
+Disallow: /ranchi/home-health-care-services/thank-you/
+Disallow: /ranchi/thank-you-call/
+Disallow: /ranchi/doctor-profile/
+Disallow: /ranchi/bio-medical-report/   
+Disallow: /ranchi/transplants/
+Disallow: /ranchi/index/getval_designation_details/
+Disallow: /ranchi/index/add_deptr_session/
+Disallow: /ranchi/index/get_next_date_slots_vc
+Disallow: /ranchi/index/get_next_date_slots_hv
+
+Disallow: /clinics-dhanori-pune/hi/
+Disallow: /clinics-dhanori-pune/kn/
+Disallow: /clinics-dhanori-pune/bn/
+Disallow: /clinics-dhanori-pune/te/
+Disallow: /clinics-dhanori-pune/ta/
+Disallow: /clinics-dhanori-pune/index/doctor_profile_date_slots_prime
+Disallow: /clinics-dhanori-pune/index/doctor_profile_date_slots
+Disallow: /clinics-dhanori-pune/thank-you/
+Disallow: /clinics-dhanori-pune/contact-us/thank-you/
+Disallow: /clinics-dhanori-pune/careers/thank-you/
+Disallow: /clinics-dhanori-pune/write-to-coo/thank-you/
+Disallow: /clinics-dhanori-pune/events/thank-you/
+Disallow: /clinics-dhanori-pune/home-health-care-services/thank-you/
+Disallow: /clinics-dhanori-pune/thank-you-call/
+Disallow: /clinics-dhanori-pune/doctor-profile/
+Disallow: /clinics-dhanori-pune/bio-medical-report/   
+Disallow: /clinics-dhanori-pune/transplants/
+Disallow: /clinics-dhanori-pune/index/getval_designation_details/
+Disallow: /clinics-dhanori-pune/index/add_deptr_session/
+Disallow: /clinics-dhanori-pune/index/get_next_date_slots_vc
+Disallow: /clinics-dhanori-pune/index/get_next_date_slots_hv
+
+Disallow: /test.cosmicnet.xyz/
+Disallow: /stage.cosmicnet.xyz/
+
+Disallow: /clinics-indiranagar/doctor-profile/
+Disallow: /indira-clinic/doctor-profile/
+Disallow: /kanakapuraroad/doctor-profile/
+Disallow: /bhubaneswar/uploads/pdf/
+Disallow: /vijayawada/uploads/bmw/reports/
+Disallow: /vijayawada/uploads/pdf/
+Disallow: /vijayawada/uploads/bmw/
+Disallow: /saltlake/uploads/bmw/reports/
+Disallow: /saltlake/uploads/bmw/
+Disallow: /broadway/uploads/bmw/
+Disallow: /broadway/uploads/bmw/reports/
+Disallow: /mukundapur/uploads/pdf/
+Disallow: /mukundapur/uploads/bmw/
+Disallow: /mukundapur/uploads/bmw/reports/
+Disallow: /dhakuria/uploads/bmw/
+Disallow: /dhakuria/uploads/bmw/reports/
+Disallow: /whitefield/uploads/pdf/
+Disallow: /whitefield/uploads/bmw/reports/
+Disallow: /whitefield/uploads/bmw/
+Disallow: /malleshwaram/uploads/bmw/
+Disallow: /malleshwaram/uploads/pdf/
+Disallow: /malleshwaram/uploads/bmw/reports/
+Disallow: /jayanagar/uploads/pdf/
+Disallow: /jayanagar/uploads/bmw/
+Disallow: /jayanagar/uploads/bmw/reports/
+Disallow: /millersroad/uploads/medicalestablishment/
+Disallow: /millersroad/uploads/bmw/
+Disallow: /varthurroad/uploads/bmw/
+Disallow: /varthurroad/uploads/bmw/reports/
+Disallow: /sarjapurroad/uploads/bmw/
+Disallow: /delhi/uploads/academic/
+Disallow: /delhi/uploads/journals/pdf/
+Disallow: /delhi/uploads/pdf/
+Disallow: /delhi/uploads/bmw/
+Disallow: /delhi/uploads/bmw/reports/
+Disallow: /gurugram/uploads/academic/
+Disallow: /gurugram/uploads/journals/pdf/
+Disallow: /gurugram/uploads/pdf/
+Disallow: /gurugram/uploads/bmw/
+Disallow: /gurugram/uploads/bmw/reports/
+Disallow: /ghaziabad/uploads/academic/
+Disallow: /ghaziabad/uploads/journals/pdf/
+Disallow: /ghaziabad/uploads/pdf/
+Disallow: /ghaziabad/uploads/bmw/
+Disallow: /ghaziabad/uploads/bmw/reports/
+Disallow: /patiala/uploads/academic/
+Disallow: /patiala/uploads/journals/pdf/
+Disallow: /patiala/uploads/pdf/
+Disallow: /patiala/uploads/bmw/
+Disallow: /patiala/uploads/bmw/reports/
+Disallow: /jaipur/uploads/academic/
+Disallow: /jaipur/uploads/journals/pdf/
+Disallow: /jaipur/uploads/pdf/
+Disallow: /jaipur/uploads/bmw/
+Disallow: /jaipur/uploads/bmw/reports/
+Disallow: /ranchi/uploads/academic/
+Disallow: /ranchi/uploads/journals/pdf/
+Disallow: /ranchi/uploads/pdf/
+Disallow: /ranchi/uploads/bmw/
+Disallow: /ranchi/uploads/bmw/reports/
+Disallow: /oldairportroad/uploads/pdf/
+Disallow: /oldairportroad/uploads/journals/pdf/
+Disallow: /oldairportroad/uploads/bmw/
+Disallow: /oldairportroad/assets/images/Eligibility_Admission.pdf/
+Disallow: /salem/uploads/pdf/
+Disallow: /salem/uploads/bmw/
+Disallow: /goa/uploads/pdf/
+Disallow: /goa/uploads/bmw/
+Disallow: /mangalore/uploads/pdf/
+Disallow: /mangalore/uploads/bmw/
+Disallow: /clinics-brookefield/uploads/pdf/
+Disallow: /clinics-budigere/uploads/pdf/
+Disallow: /hebbal/uploads/bmw/
+Disallow: /hebbal/uploads/bmw/reports/
+Disallow: /kharadi/uploads/bmw/
+Disallow: /kharadi/uploads/bmw/reports/
+Disallow: /baner/uploads/bmw/
+Disallow: /baner/uploads/bmw/reports/
+Disallow: /yeshwanthpur/uploads/bmw/
+Disallow: /yeshwanthpur/uploads/bmw/reports/
+Disallow: /mysore/uploads/bmw/
+Disallow: /mysore/uploads/bmw/reports/
+Disallow: /doddaballapur/uploads/bmw/
+Disallow: /doddaballapur/uploads/bmw/reports/
+
+Disallow: /what-is-the-neonatal-intensive-care-unit-1797290173/amp
+Disallow: /*/zlib/
+
+Disallow: /oldairportroad/zlib/gzheader
+Disallow: /whitefield/zlib/gzheader
+Disallow: /clinics-brookefield/zlib/gzheader
+Disallow: /jayanagar/zlib/gzheader
+Disallow: /clinics-jayanagar/zlib/gzheader
+Disallow: /malleshwaram/zlib/gzheader
+Disallow: /yeshwanthpur/zlib/gzheader
+Disallow: /hebbal/zlib/gzheader
+Disallow: /sarjapurroad/zlib/gzheader
+Disallow: /varthurroad/zlib/gzheader
+Disallow: /doddaballapur/zlib/gzheader
+Disallow: /millersroad/zlib/gzheader
+Disallow: /mysore/zlib/gzheader
+Disallow: /mangalore/zlib/gzheader
+Disallow: /delhi/zlib/gzheader
+Disallow: /gurugram/zlib/gzheader
+Disallow: /ghaziabad/zlib/gzheader
+Disallow: /patiala/zlib/gzheader
+Disallow: /jaipur/zlib/gzheader
+Disallow: /goa/zlib/gzheader
+Disallow: /vijayawada/zlib/gzheader
+Disallow: /salem/zlib/gzheader
+Disallow: /kharadi/zlib/gzheader
+Disallow: /saltlake/zlib/gzheader
+Disallow: /baner/zlib/gzheader
+Disallow: /clinics-begur/zlib/gzheader
+Disallow: /clinics-sarjapur/zlib/gzheader
+Disallow: /dhakuria/zlib/gzheader
+Disallow: /mukundapur/zlib/gzheader
+Disallow: /broadway/zlib/gzheader
+Disallow: /bhubaneswar/zlib/gzheader
+Disallow: /clinics-budigere/zlib/gzheader
+Disallow: /clinics-indiranagar/zlib/gzheader
+Disallow: /indira-clinic/zlib/gzheader
+Disallow: /kanakapuraroad/zlib/gzheader
+
+Disallow: /oldairportroad/zlib/deflate
+Disallow: /whitefield/zlib/deflate
+Disallow: /clinics-brookefield/zlib/deflate
+Disallow: /jayanagar/zlib/deflate
+Disallow: /clinics-jayanagar/zlib/deflate
+Disallow: /malleshwaram/zlib/deflate
+Disallow: /yeshwanthpur/zlib/deflate
+Disallow: /hebbal/zlib/deflate
+Disallow: /sarjapurroad/zlib/deflate
+Disallow: /varthurroad/zlib/deflate
+Disallow: /doddaballapur/zlib/deflate
+Disallow: /millersroad/zlib/deflate
+Disallow: /mysore/zlib/deflate
+Disallow: /mangalore/zlib/deflate
+Disallow: /delhi/zlib/deflate
+Disallow: /gurugram/zlib/deflate
+Disallow: /ghaziabad/zlib/deflate
+Disallow: /patiala/zlib/deflate
+Disallow: /jaipur/zlib/deflate
+Disallow: /goa/zlib/deflate
+Disallow: /vijayawada/zlib/deflate
+Disallow: /salem/zlib/deflate
+Disallow: /kharadi/zlib/deflate
+Disallow: /saltlake/zlib/deflate
+Disallow: /baner/zlib/deflate
+Disallow: /clinics-begur/zlib/deflate
+Disallow: /clinics-sarjapur/zlib/deflate
+Disallow: /dhakuria/zlib/deflate
+Disallow: /mukundapur/zlib/deflate
+Disallow: /broadway/zlib/deflate
+Disallow: /bhubaneswar/zlib/deflate
+Disallow: /clinics-budigere/zlib/deflate
+Disallow: /clinics-indiranagar/zlib/deflate
+Disallow: /indira-clinic/zlib/deflate
+Disallow: /kanakapuraroad/zlib/deflate
+
+Disallow: /oldairportroad/zlib/messages/
+Disallow: /whitefield/zlib/messages/
+Disallow: /clinics-brookefield/zlib/messages/
+Disallow: /jayanagar/zlib/messages/
+Disallow: /clinics-jayanagar/zlib/messages/
+Disallow: /malleshwaram/zlib/messages/
+Disallow: /yeshwanthpur/zlib/messages/
+Disallow: /hebbal/zlib/messages/
+Disallow: /sarjapurroad/zlib/messages/
+Disallow: /varthurroad/zlib/messages/
+Disallow: /doddaballapur/zlib/messages/
+Disallow: /millersroad/zlib/messages/
+Disallow: /mysore/zlib/messages/
+Disallow: /mangalore/zlib/messages/
+Disallow: /delhi/zlib/messages/
+Disallow: /gurugram/zlib/messages/
+Disallow: /ghaziabad/zlib/messages/
+Disallow: /patiala/zlib/messages/
+Disallow: /jaipur/zlib/messages/
+Disallow: /goa/zlib/messages/
+Disallow: /vijayawada/zlib/messages/
+Disallow: /salem/zlib/messages/
+Disallow: /kharadi/zlib/messages/
+Disallow: /saltlake/zlib/messages/
+Disallow: /baner/zlib/messages/
+Disallow: /clinics-begur/zlib/messages/
+Disallow: /clinics-sarjapur/zlib/messages/
+Disallow: /dhakuria/zlib/messages/
+Disallow: /mukundapur/zlib/messages/
+Disallow: /broadway/zlib/messages/
+Disallow: /bhubaneswar/zlib/messages/
+Disallow: /clinics-budigere/zlib/messages/
+Disallow: /clinics-indiranagar/zlib/messages/
+Disallow: /indira-clinic/zlib/messages/
+Disallow: /kanakapuraroad/zlib/messages/
+
+
+# Block blog filter variations
+Disallow: /blogs/*?filter_by=
+Disallow: /blog/category/*?filter_by=
+
+# Block blog ID parameter variations (doctor names in query string)
+Disallow: /blogs/*?id=
+
+# Block search parameter variations
+Disallow: /*?q=
+
+# Block homepage and other junk parameters
+Disallow: /*?gclid=
+Disallow: /*?h=
+Disallow: /*?p=
+Disallow: /*?pic=
+Disallow: /*?field_specialty_details_tid=
+
+# Block doctors-list parameter variations (keep clean doctors-list crawlable)
+Disallow: /*/doctors-list?page=
+Disallow: /doctors-list/*?hospital=
+Disallow: /doctors-list/*?view=
+
+# Block media/digital-media parameter variations (keep base path crawlable)
+Disallow: /media/digital-media?page=
+Disallow: /media/digital-media/*?page=
+Disallow: /media/digital-media/*?hospital=
+Disallow: /media/digital-media/*?category=
+Disallow: /media/digital-media/*?date_filter
+
+Disallow: /fetch-citywisesearch_doctors
+Disallow: /fetch-search_doctors
+
+# Catch unwanted multiple slashes after parameters
+Disallow: /*?*//
+
+
+Disallow: /oldairportroad/index/get_next_date_slots_prime
+Disallow: /whitefield/index/get_next_date_slots_prime
+Disallow: /clinics-brookefield/index/get_next_date_slots_prime
+Disallow: /jayanagar/index/get_next_date_slots_prime
+Disallow: /clinics-jayanagar/index/get_next_date_slots_prime
+Disallow: /malleshwaram/index/get_next_date_slots_prime
+Disallow: /yeshwanthpur/index/get_next_date_slots_prime
+Disallow: /hebbal/index/get_next_date_slots_prime
+Disallow: /sarjapurroad/index/get_next_date_slots_prime
+Disallow: /doddaballapur/index/get_next_date_slots_prime
+Disallow: /millersroad/index/get_next_date_slots_prime
+Disallow: /mysore/index/get_next_date_slots_prime
+Disallow: /mangalore/index/get_next_date_slots_prime
+Disallow: /delhi/index/get_next_date_slots_prime
+Disallow: /gurugram/index/get_next_date_slots_prime
+Disallow: /ghaziabad/index/get_next_date_slots_prime
+Disallow: /patiala/index/get_next_date_slots_prime
+Disallow: /jaipur/index/get_next_date_slots_prime
+Disallow: /goa/index/get_next_date_slots_prime
+Disallow: /vijayawada/index/get_next_date_slots_prime
+Disallow: /salem/index/get_next_date_slots_prime
+Disallow: /kharadi/index/get_next_date_slots_prime
+Disallow: /saltlake/index/get_next_date_slots_prime
+Disallow: /baner/index/get_next_date_slots_prime
+Disallow: /clinics-begur/index/get_next_date_slots_prime
+Disallow: /clinics-sarjapur/index/get_next_date_slots_prime
+Disallow: /clinics-budigere/index/get_next_date_slots_prime
+Disallow: /clinics-indiranagar/index/get_next_date_slots_prime
+Disallow: /indira-clinic/index/get_next_date_slots_prime
+Disallow: /kanakapuraroad/index/get_next_date_slots_prime
+Disallow: /clinics-dhanori-pune/index/get_next_date_slots_prime
+
+Disallow: /yelahanka/hi/
+Disallow: /yelahanka/kn/
+Disallow: /yelahanka/bn/
+Disallow: /yelahanka/te/
+Disallow: /yelahanka/ta/
+Disallow: /yelahanka/index/doctor_profile_date_slots_prime
+Disallow: /yelahanka/index/doctor_profile_date_slots
+Disallow: /yelahanka/index/doctor_profile_date_slots_vc
+Disallow: /yelahanka/index/get_next_date_slots_hv
+Disallow: /yelahanka/index/get_next_date_slots_prime
+Disallow: /yelahanka/thank-you/
+Disallow: /yelahanka/contact-us/thank-you/
+Disallow: /yelahanka/careers/thank-you/
+Disallow: /yelahanka/write-to-coo/thank-you/
+Disallow: /yelahanka/events/thank-you/
+Disallow: /yelahanka/home-health-care-services/thank-you/
+Disallow: /yelahanka/thank-you-call/
+Disallow: /yelahanka/doctor-profile/
+Disallow: /yelahanka/medical-establishment/
+Disallow: /yelahanka/bio-medical-report/
+Disallow: /yelahanka/transplants/
+Disallow: /yelahanka/index/getval_designation_details/
+Disallow: /yelahanka/index/add_deptr_session/
+Disallow: /yelahanka/index/get_next_date_slots_vc
+Disallow: /yelahanka/index/get_next_date_slots_hv
+Disallow: /yelahanka/uploads/bmw/
+Disallow: /yelahanka/uploads/bmw/reports/
+Disallow: /yelahanka/zlib/gzheader
+Disallow: /yelahanka/zlib/deflate
+Disallow: /yelahanka/zlib/messages/
+
+Disallow: /clinic-cuttack/index/getval_designation_details/
+Disallow: /clinic-cuttack/index/add_deptr_session/
+Disallow: /clinic-cuttack/index/get_next_date_slots_vc
+Disallow: /clinic-cuttack/index/get_next_date_slots_hv
+Disallow: /clinic-cuttack/doctor-profile/
+Disallow: /clinic-cuttack/zlib/gzheader
+Disallow: /clinic-cuttack/zlib/deflate
+Disallow: /clinic-cuttack/zlib/messages/
+Disallow: /clinic-cuttack/index/get_next_date_slots_prime
+
+
+Disallow: /clinics-porvorim/hi/
+Disallow: /clinics-porvorim/kn/
+Disallow: /clinics-porvorim/bn/
+Disallow: /clinics-porvorim/te/
+Disallow: /clinics-porvorim/ta/
+Disallow: /clinics-porvorim/index/doctor_profile_date_slots_prime
+Disallow: /clinics-porvorim/index/doctor_profile_date_slots
+Disallow: /clinics-porvorim/index/doctor_profile_date_slots_vc
+Disallow: /clinics-porvorim/index/get_next_date_slots_hv
+Disallow: /clinics-porvorim/index/get_next_date_slots_prime
+Disallow: /clinics-porvorim/thank-you/
+Disallow: /clinics-porvorim/contact-us/thank-you/
+Disallow: /clinics-porvorim/careers/thank-you/
+Disallow: /clinics-porvorim/write-to-coo/thank-you/
+Disallow: /clinics-porvorim/events/thank-you/
+Disallow: /clinics-porvorim/home-health-care-services/thank-you/
+Disallow: /clinics-porvorim/thank-you-call/
+Disallow: /clinics-porvorim/doctor-profile/
+Disallow: /clinics-porvorim/medical-establishment/
+Disallow: /clinics-porvorim/bio-medical-report/
+Disallow: /clinics-porvorim/transplants/
+Disallow: /clinics-porvorim/index/getval_designation_details/
+Disallow: /clinics-porvorim/index/add_deptr_session/
+Disallow: /clinics-porvorim/index/get_next_date_slots_vc
+Disallow: /clinics-porvorim/index/get_next_date_slots_hv
+Disallow: /clinics-porvorim/uploads/bmw/
+Disallow: /clinics-porvorim/uploads/bmw/reports/
+Disallow: /clinics-porvorim/zlib/gzheader
+Disallow: /clinics-porvorim/zlib/deflate
+Disallow: /clinics-porvorim/zlib/messages/
+
+Disallow: /electronicscity/hi/
+Disallow: /electronicscity/kn/
+Disallow: /electronicscity/bn/
+Disallow: /electronicscity/te/
+Disallow: /electronicscity/ta/
+Disallow: /electronicscity/index/doctor_profile_date_slots_prime
+Disallow: /electronicscity/index/doctor_profile_date_slots
+Disallow: /electronicscity/index/doctor_profile_date_slots_vc
+Disallow: /electronicscity/index/get_next_date_slots_hv
+Disallow: /electronicscity/index/get_next_date_slots_prime
+Disallow: /electronicscity/thank-you/
+Disallow: /electronicscity/contact-us/thank-you/
+Disallow: /electronicscity/careers/thank-you/
+Disallow: /electronicscity/write-to-coo/thank-you/
+Disallow: /electronicscity/events/thank-you/
+Disallow: /electronicscity/home-health-care-services/thank-you/
+Disallow: /electronicscity/thank-you-call/
+Disallow: /electronicscity/doctor-profile/
+Disallow: /electronicscity/medical-establishment/
+Disallow: /electronicscity/bio-medical-report/
+Disallow: /electronicscity/transplants/
+Disallow: /electronicscity/index/getval_designation_details/
+Disallow: /electronicscity/index/add_deptr_session/
+Disallow: /electronicscity/index/get_next_date_slots_vc
+Disallow: /electronicscity/index/get_next_date_slots_hv
+Disallow: /electronicscity/uploads/bmw/
+Disallow: /electronicscity/uploads/bmw/reports/
+Disallow: /electronicscity/zlib/gzheader
+Disallow: /electronicscity/zlib/deflate
+Disallow: /electronicscity/zlib/messages/
+
+User-agent: GPTBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /.well-known/ucp.json
+
+User-agent: OAI-SearchBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: ChatGPT-User
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: ClaudeBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /.well-known/ucp.json
+
+User-agent: anthropic-ai
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: PerplexityBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /.well-known/ucp.json
+
+User-agent: Google-Extended
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /.well-known/ucp.json

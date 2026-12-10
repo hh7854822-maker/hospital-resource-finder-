@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant P as Patient Browser
+  participant A as Express API
+  participant D as SQLite DB
+  participant H as Hospital Admin
+  P->>A: GET /api/hospitals?lat=...&emergency=true
+  A->>D: Query bounding box + services
+  D-->>A: Matching rows
+  A-->>P: Sorted JSON results
+  H->>A: PUT /api/admin/hospitals/:id/status (JWT)
+  A->>D: UPDATE hospitals & INSERT audit_log
+  A-->>H: 200 OK
+  P->>A: 30s Polling Refresh
+  A-->>P: Updated status badge

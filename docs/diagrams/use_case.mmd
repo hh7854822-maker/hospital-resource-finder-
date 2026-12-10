@@ -1,0 +1,8 @@
+flowchart LR
+  P((Patient / Attendant)) --> UC1[Search Nearby Hospitals]
+  P --> UC2[One-Tap Emergency Filter]
+  P --> UC3[Filter Resources & Accessibility]
+  P --> UC4[View Map, Profile & Post Review]
+  HA((Hospital Admin)) --> UC5[Update Status, Beds & Blood Stock]
+  SA((Super Admin)) --> UC5
+  SA --> UC6[Manage Hospitals & Moderate Reviews]

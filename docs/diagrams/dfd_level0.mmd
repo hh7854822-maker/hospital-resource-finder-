@@ -1,0 +1,6 @@
+flowchart LR
+  Patient[Patient / Attendant] -->|Search Query & Reviews| System((0.0 Hospital Resource Finder))
+  System -->|Ranked Hospitals & Status| Patient
+  Admin[Hospital / Super Admin] -->|Updates & Moderation| System
+  System -->|Audit & Dashboard| Admin
+  System <-->|Map Tiles| OSM[OpenStreetMap]

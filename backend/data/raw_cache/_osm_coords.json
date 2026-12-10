@@ -1,0 +1,177 @@
+{
+  "nimhans": {
+    "lat": 12.938838,
+    "lng": 77.598179,
+    "display": "NIMHANS Hospital, Doctor M H Marigowda Road, Chinnayanapalya, Lakkasandra, BHEL Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560029, India"
+  },
+  "kidwai": {
+    "lat": 12.936425,
+    "lng": 77.598166,
+    "display": "Kidwai Memorial Institute of Oncology, Dairy Circle Flyover, Lakkasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India"
+  },
+  "igich": {
+    "lat": 12.937178,
+    "lng": 77.59199,
+    "display": "Indira Gandhi Institute Of Child Health, 8th Main Road, Someshwaranagar, Kanakanapalya, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560029, India"
+  },
+  "stjohns": {
+    "lat": 12.929678,
+    "lng": 77.618358,
+    "display": "St.John's Medical College Hospital, Sarjapur Road, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India"
+  },
+  "bbh": {
+    "lat": 13.035789,
+    "lng": 77.589498,
+    "display": "Bangalore Baptist Hospital Blood Bank, Bellary Road, Anand Nagar Colony, Hebbal, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560024, India"
+  },
+  "kims_blr": {
+    "lat": 12.956302,
+    "lng": 77.574787,
+    "display": "Kims Hospital and Research Centre, Lalbagh Fort Road, VV Puram, V.V Puram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India"
+  },
+  "fortis_bg": {
+    "lat": 12.894751,
+    "lng": 77.598676,
+    "display": "Fortis Hospitals, Bannerghatta Road, Bannerghatta Road, Panduranga Nagar, Arekere, Doresanipalya, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India"
+  },
+  "fortis_cg": {
+    "lat": 12.988549,
+    "lng": 77.594574,
+    "display": "Fortis Hospitals Limited, Bengaluru Urban, Cunningham Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India"
+  },
+  "fortis_rajaji": {
+    "lat": 12.988165,
+    "lng": 77.554818,
+    "display": "Fortis Hospital, 111, 46th A Cross Road, Rajajinagar 3rd Block, Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India"
+  },
+  "manipal_oar": {
+    "lat": 12.959678,
+    "lng": 77.649238,
+    "display": "Manipal Hospital, HAL Old Airport Road, Corporation Colony, Kodihalli, Konena Agrahara, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560017, India"
+  },
+  "manipal_wf": {
+    "lat": 12.958181,
+    "lng": 77.745381,
+    "display": "Manipal Hospitals, Whitefield Main Road, Ramagondanahalli, Whitefield, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India"
+  },
+  "hosmat": {
+    "lat": 12.969112,
+    "lng": 77.613309,
+    "display": "Hosmat Hospital, Magrath Road, Corporation Quarters, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India"
+  },
+  "victoria": {
+    "lat": 12.963503,
+    "lng": 77.573711,
+    "display": "Victoria Hospital, BGS Flyover, K.R Market, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India"
+  },
+  "bowring": {
+    "lat": 12.983343,
+    "lng": 77.604687,
+    "display": "Bowring and Lady Curzon Hospitals, Lady Curzon Road, Tasker Town, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+  },
+  "vanivilas": {
+    "lat": 12.961464,
+    "lng": 77.574019,
+    "display": "Vanivilas Women and Children Hospital, Aluri Venkata Rao Road, K.R Market, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India"
+  },
+  "stmarthas": {
+    "lat": 12.906113,
+    "lng": 77.542548,
+    "display": "St. Martha's Hospital, Dr. Vishnuvardhan Road, Subramanyapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560061, India"
+  },
+  "stphilomena": {
+    "lat": 12.964953,
+    "lng": 77.611159,
+    "display": "St. Philomena's Hospital, 4, Anjaneya Temple Street, Xavier Layout, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560047, India"
+  },
+  "narayana_nics": {
+    "lat": 12.808022,
+    "lng": 77.694784,
+    "display": "Narayana Hrudayalaya, Hennagara Main road, Bommasandra Industrial Estate, Kitthiganahalli, Hennagara, Anekal, Bengaluru Urban, Karnataka, 560099, India"
+  },
+  "sparsh_infantry": {
+    "lat": 12.98333,
+    "lng": 77.594536,
+    "display": "Sparsh Hospital For Advanced Surgeries, Bengaluru Urban, Infantry Road, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+  },
+  "ramaiah": {
+    "lat": 13.02822,
+    "lng": 77.569732,
+    "display": "Ramaiah Memorial Hospital, MSR College Road, Jaladarshini Layout, Aramane Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560054, India"
+  },
+  "stmarthas_nrupathunga": {
+    "lat": 12.973008,
+    "lng": 77.585602,
+    "display": "Nrupathunga University, Old Post Office Road, Cubbonpet, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+  },
+  "kcgeneral": {
+    "lat": 13.002735,
+    "lng": 77.570325,
+    "display": "Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India"
+  },
+  "rgicd": {
+    "lat": 12.93012,
+    "lng": 77.601329,
+    "display": "Spar, Hombegowda Nagar, S.G Palya, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India"
+  },
+  "cloudnine_jn": {
+    "lat": 12.933863,
+    "lng": 77.583034,
+    "display": "Jayanagar 3rd Block, Yediyuru, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India"
+  },
+  "sparsh_yeshwanthpur": {
+    "lat": 13.018774,
+    "lng": 77.555293,
+    "display": "BMTC Depot 26 (Yeshwanthpura), Subedarpalya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India"
+  },
+  "nn_rajaji": {
+    "lat": 12.985583,
+    "lng": 77.549312,
+    "display": "Basaveshwaranagar Flyover, Rajajinagar 3rd Block, Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India"
+  },
+  "sankara": {
+    "lat": 12.956095,
+    "lng": 77.730872,
+    "display": "Siddapura (towards Kundalahalli Gate), Varthur Road, Meenakshi Layout, Kundalahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India"
+  },
+  "esic_rajaji": {
+    "lat": 13.003129,
+    "lng": 77.551153,
+    "display": "Rajajinagar 1st Block, Basaveshwaranagar, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India"
+  },
+  "vsh": {
+    "lat": 12.969538,
+    "lng": 77.594475,
+    "display": "Vittal Mallya Road, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+  },
+  "sssihms_epip": {
+    "lat": 12.995743,
+    "lng": 77.757949,
+    "display": "Whitefield (Kadugodi), SH35, Belathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India"
+  },
+  "nn_indira": {
+    "lat": 12.981243,
+    "lng": 77.640774,
+    "display": "100 Feet Road, Old Binnamangala, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560038, India"
+  },
+  "sparsh_sarjapur": {
+    "lat": 12.920403,
+    "lng": 77.665378,
+    "display": "Sarjapur Road, Ambalipura, Haralur, Kasavanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560103, India"
+  },
+  "sankara_kunda": {
+    "lat": 12.970242,
+    "lng": 77.712492,
+    "display": "Kundalahalli Gate, Kundalahalli Main Road, Green Domain Layout, EPIP Zone, Bharath Aikya Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India"
+  },
+  "stphilomena_vivek": {
+    "lat": 12.952925,
+    "lng": 77.623137,
+    "display": "Viveknagar, Vannarpet, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560047, India"
+  },
+  "jayadeva_j9": {
+    "lat": 12.918057,
+    "lng": 77.599187,
+    "display": "Sri Jayadeva Institute of Cardiology Blood Bank, Bannerghatta Road, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560069, India"
+  }
+}

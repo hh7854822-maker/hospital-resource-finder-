@@ -1,0 +1,10 @@
+# robots.txt
+# Narayana Nethralaya
+# https://www.narayananethralaya.org/
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# XML Sitemap
+Sitemap: https://www.narayananethralaya.org/sitemap_index.xml

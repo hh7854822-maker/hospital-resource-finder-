@@ -1,0 +1,340 @@
+{
+  "nimhans_contact.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "08026995201",
+      "08026995203",
+      "08026995001",
+      "08026995005",
+      "08026995004",
+      "08026995010"
+    ]
+  },
+  "nimhans_doctors.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080 - 26995000"
+    ]
+  },
+  "stjohns_hospital.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "+918022065000",
+      "+918022065001"
+    ]
+  },
+  "bbh_doctors.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "8880408040",
+      "+91 8022024700"
+    ]
+  },
+  "kims_blr_contact.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": []
+  },
+  "sssihms_home.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "+918047104600",
+      "+918028004600",
+      "+918296004600"
+    ]
+  },
+  "sankara_home.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": []
+  },
+  "narayana_nethralaya_doctors_rajaji.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080- 66121641"
+    ]
+  },
+  "sakra_contact.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "1800 202 4969",
+      "080 4969 4969",
+      "08049624962",
+      "080 4962 4962",
+      "08049694969"
+    ]
+  },
+  "sakra_doctors.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "1800 202 4969",
+      "080 4969 4969",
+      "08049624962",
+      "080 4962 4962",
+      "+91 80 49695080",
+      "+91 9606028119"
+    ]
+  },
+  "aster_cmi_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080-4342-0100",
+      "080-4647-4647"
+    ]
+  },
+  "aster_whitefield_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080-4510-8888",
+      "080-4510-8899"
+    ]
+  },
+  "sagar_home.html": {
+    "ldCount": 2,
+    "lds": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "LocalBusiness"
+        ],
+        "name": "Sagar Hospitals, Jayanagar",
+        "url": "https://www.sagarhospitals.in/",
+        "image": "https://www.sagarhospitals.in/wp-content/uploads/2022/05/sagar-hospital-best-multispeciality-hospital-in-bangalore.webp",
+        "priceRange": "₹₹₹",
+        "parentOrganization": {
+          "@type": "Hospital",
+          "name": "Sagar Hospitals"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "#44/54, 30th Cross Road, Tilak Nagar, Jayanagar",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "postalCode": "560041",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 12.928,
+          "longitude": 77.5996
+        },
+        "telephone": "+91 80 69555555",
+        "openingHours": "Mo-Su 00:00-23:59"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "LocalBusiness"
+        ],
+        "name": "Sagar Hospitals – DSI, Banashankari",
+        "url": "https://www.sagarhospitals.in/",
+        "image": "https://www.sagarhospitals.in/wp-content/uploads/2022/05/sagar-hospital-best-multispeciality-hospital-in-bangalore.webp",
+        "priceRange": "₹₹₹",
+        "parentOrganization": {
+          "@type": "Hospital",
+          "name": "Sagar Hospitals"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Behind DSI Campus, Shavige Malleshwara Hills, Kumaraswamy Layout",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "postalCode": "560078",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 12.90795,
+          "longitude": 77.565063
+        },
+        "telephone": "+91 80 69555555",
+        "openingHours": "Mo-Su 00:00-23:59"
+      }
+    ],
+    "tels": [
+      "08069555555",
+      "08042888100",
+      "08042999100",
+      "9591991801",
+      "9591991826",
+      "080 69555555"
+    ]
+  },
+  "sparsh_contact.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080-65906820",
+      "08061222000"
+    ]
+  },
+  "sparsh_doctors.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080-65906820",
+      "08061222000"
+    ]
+  },
+  "fortis_bg_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "8588821676"
+    ]
+  },
+  "fortis_cg_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "9686860310"
+    ]
+  },
+  "fortis_rajaji_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "9538311144"
+    ]
+  },
+  "gleneagles_kengeri_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080 4669 4311",
+      "082972 22222",
+      "040 6921 6060",
+      "022 6767 0202",
+      "080 2424 2424",
+      "044 4624 2424"
+    ]
+  },
+  "gleneagles_richmond_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "080 4669 4311",
+      "082972 22222",
+      "040 6921 6060",
+      "022 6767 0202",
+      "080 2424 2424",
+      "044 4624 2424"
+    ]
+  },
+  "hosmat_contact.html": {
+    "ldCount": 1,
+    "lds": [
+      {
+        "@type": [
+          "Hospital",
+          "Organization"
+        ],
+        "@id": "https://hosmathospitals.com/#organization",
+        "name": "HOSMAT Hospitals",
+        "url": "https://hosmathospitals.com",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://hosmathospitals.com/#logo",
+          "url": "https://hosmathospitals.com/wp-content/uploads/2025/07/HOSMAT-Hospitals-logo-512px-x-512px.webp",
+          "contentUrl": "https://hosmathospitals.com/wp-content/uploads/2025/07/HOSMAT-Hospitals-logo-512px-x-512px.webp",
+          "caption": "HOSMAT Hospitals",
+          "inLanguage": "en-US",
+          "width": "512",
+          "height": "512"
+        },
+        "openingHours": [
+          "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+        ],
+        "image": {
+          "@id": "https://hosmathospitals.com/#logo"
+        }
+      }
+    ],
+    "tels": [
+      "080 25593796",
+      "+919796197961",
+      "080-25593796",
+      "+91 80-25593796"
+    ]
+  },
+  "hosmat_doctors.html": {
+    "ldCount": 1,
+    "lds": [
+      {
+        "@type": [
+          "Hospital",
+          "Organization"
+        ],
+        "@id": "https://hosmathospitals.com/#organization",
+        "name": "HOSMAT Hospitals",
+        "url": "https://hosmathospitals.com",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://hosmathospitals.com/#logo",
+          "url": "https://hosmathospitals.com/wp-content/uploads/2025/07/HOSMAT-Hospitals-logo-512px-x-512px.webp",
+          "contentUrl": "https://hosmathospitals.com/wp-content/uploads/2025/07/HOSMAT-Hospitals-logo-512px-x-512px.webp",
+          "caption": "HOSMAT Hospitals",
+          "inLanguage": "en-US",
+          "width": "512",
+          "height": "512"
+        },
+        "openingHours": [
+          "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+        ],
+        "image": {
+          "@id": "https://hosmathospitals.com/#logo"
+        }
+      }
+    ],
+    "tels": [
+      "+91 80-25593796"
+    ]
+  },
+  "manipal_oar_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "18001025555",
+      "080-22221111",
+      "08022221111",
+      "08242222227",
+      "01140407070",
+      "01246165666"
+    ]
+  },
+  "manipal_whitefield_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "18001025555",
+      "080-22221111",
+      "08022221111",
+      "08242222227",
+      "01140407070",
+      "01246165666"
+    ]
+  },
+  "cloudnine_jayanagar_branch.html": {
+    "ldCount": 0,
+    "lds": [],
+    "tels": [
+      "+919972899728",
+      "+919972499724",
+      "+919972999729",
+      "+918066732263",
+      "+91 80 6673 2263"
+    ]
+  }
+}

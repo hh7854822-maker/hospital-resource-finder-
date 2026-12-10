@@ -1,0 +1,16 @@
+erDiagram
+  HOSPITALS ||--o{ SERVICES : offers
+  HOSPITALS ||--o{ BLOOD_STOCK : stores
+  HOSPITALS ||--o{ ACCESSIBILITY : supports
+  HOSPITALS ||--o{ DOCTORS : employs
+  DOCTORS ||--o{ DOCTOR_TIMINGS : holds_opd_slot
+  HOSPITALS ||--o{ REVIEWS : receives
+  HOSPITALS ||--o{ USERS : managed_by
+  USERS ||--o{ AUDIT_LOG : records
+  HOSPITALS ||--o{ AUDIT_LOG : audited_for
+  SPECIALTIES {
+    int id PK
+    string name
+    string synonyms_json
+    string keywords_json
+  }

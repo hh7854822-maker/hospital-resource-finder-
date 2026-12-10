@@ -1,0 +1,6 @@
+flowchart LR
+  User["Patient / Attendant Browser (React 18 + Leaflet + PWA)"] -->|HTTPS /api| API["Express.js REST API (:5000)"]
+  Admin["Hospital / Super Admin"] -->|JWT Auth /api/admin| API
+  API --> DB[("SQLite hospitals.db")]
+  User -->|Tiles| OSM["OpenStreetMap Tile Server"]
+  API -->|Production| Dist["frontend/dist SPA"]
